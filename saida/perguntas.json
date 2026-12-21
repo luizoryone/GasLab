@@ -1,0 +1,642 @@
+[
+  {
+    "q": "Qual a unidade do medidor?",
+    "alvo": "N01",
+    "grupo": "treino",
+    "word": "N01",
+    "char_wb": "N01",
+    "lexico": "N01",
+    "hash": "N01",
+    "hibrido": "N01"
+  },
+  {
+    "q": "Como calcular o consumo pelas leituras?",
+    "alvo": "N01",
+    "grupo": "treino",
+    "word": "N01",
+    "char_wb": "N01",
+    "lexico": "N01",
+    "hash": "N01",
+    "hibrido": "N01"
+  },
+  {
+    "q": "Qual a vigência?",
+    "alvo": "N01",
+    "grupo": "treino",
+    "word": "N01",
+    "char_wb": "N01",
+    "lexico": "N01",
+    "hash": "N01",
+    "hibrido": "N01"
+  },
+  {
+    "q": "Aceita volume negativo?",
+    "alvo": "N01",
+    "grupo": "treino",
+    "word": "N01",
+    "char_wb": "N01",
+    "lexico": "N01",
+    "hash": "N01",
+    "hibrido": "N01"
+  },
+  {
+    "q": "Que mês é válido?",
+    "alvo": "N01",
+    "grupo": "treino",
+    "word": "N01",
+    "char_wb": "N01",
+    "lexico": "N03",
+    "hash": "N03",
+    "hibrido": "N03"
+  },
+  {
+    "q": "O que é leitura anterior?",
+    "alvo": "N01",
+    "grupo": "treino",
+    "word": "N01",
+    "char_wb": "N01",
+    "lexico": "N01",
+    "hash": "N01",
+    "hibrido": "N01"
+  },
+  {
+    "q": "Como medir o gás residencial?",
+    "alvo": "N01",
+    "grupo": "treino",
+    "word": "N01",
+    "char_wb": "N01",
+    "lexico": "N01",
+    "hash": "N01",
+    "hibrido": "N01"
+  },
+  {
+    "q": "A leitura atual pode ser menor?",
+    "alvo": "N01",
+    "grupo": "treino",
+    "word": "N01",
+    "char_wb": "N01",
+    "lexico": "N01",
+    "hash": "N01",
+    "hibrido": "N01"
+  },
+  {
+    "q": "Qual é a competência válida?",
+    "alvo": "N01",
+    "grupo": "validacao",
+    "word": "N01",
+    "char_wb": "N01",
+    "lexico": "N01",
+    "hash": "N01",
+    "hibrido": "N01"
+  },
+  {
+    "q": "O consumo deve ser inteiro?",
+    "alvo": "N01",
+    "grupo": "validacao",
+    "word": "N01",
+    "char_wb": "N01",
+    "lexico": "N01",
+    "hash": "N01",
+    "hibrido": "N01"
+  },
+  {
+    "q": "O medidor usa metros cúbicos?",
+    "alvo": "N01",
+    "grupo": "validacao",
+    "word": "N01",
+    "char_wb": "N01",
+    "lexico": "N01",
+    "hash": "N01",
+    "hibrido": "N01"
+  },
+  {
+    "q": "Qual a data de vigência?",
+    "alvo": "N01",
+    "grupo": "validacao",
+    "word": "N01",
+    "char_wb": "N01",
+    "lexico": "N01",
+    "hash": "N01",
+    "hibrido": "N01"
+  },
+  {
+    "q": "Como apurar o volume declarado?",
+    "alvo": "N01",
+    "grupo": "teste",
+    "word": "N01",
+    "char_wb": "N01",
+    "lexico": "N01",
+    "hash": "N01",
+    "hibrido": "N01"
+  },
+  {
+    "q": "Se a leitura regredir o que acontece?",
+    "alvo": "N01",
+    "grupo": "teste",
+    "word": "N01",
+    "char_wb": "N01",
+    "lexico": "N01",
+    "hash": "N01",
+    "hibrido": "N01"
+  },
+  {
+    "q": "Posso informar frações de metro cúbico?",
+    "alvo": "N01",
+    "grupo": "teste",
+    "word": "N02",
+    "char_wb": "N02",
+    "lexico": "REVER",
+    "hash": "N01",
+    "hibrido": "N01"
+  },
+  {
+    "q": "Em quais meses vale a norma?",
+    "alvo": "N01",
+    "grupo": "teste",
+    "word": "N02",
+    "char_wb": "N01",
+    "lexico": "REVER",
+    "hash": "N02",
+    "hibrido": "N02"
+  },
+  {
+    "q": "Qual é a primeira faixa?",
+    "alvo": "N02",
+    "grupo": "treino",
+    "word": "N02",
+    "char_wb": "N02",
+    "lexico": "N02",
+    "hash": "N02",
+    "hibrido": "N02"
+  },
+  {
+    "q": "E a segunda faixa?",
+    "alvo": "N02",
+    "grupo": "treino",
+    "word": "N02",
+    "char_wb": "N02",
+    "lexico": "N02",
+    "hash": "N02",
+    "hibrido": "N02"
+  },
+  {
+    "q": "O que custa a terceira faixa?",
+    "alvo": "N02",
+    "grupo": "treino",
+    "word": "N02",
+    "char_wb": "N02",
+    "lexico": "N02",
+    "hash": "N02",
+    "hibrido": "N02"
+  },
+  {
+    "q": "Como cobrar excedente?",
+    "alvo": "N02",
+    "grupo": "treino",
+    "word": "N02",
+    "char_wb": "N02",
+    "lexico": "N02",
+    "hash": "N04",
+    "hibrido": "N02"
+  },
+  {
+    "q": "Quanto custam os primeiros 10 metros?",
+    "alvo": "N02",
+    "grupo": "treino",
+    "word": "N02",
+    "char_wb": "N02",
+    "lexico": "N02",
+    "hash": "N02",
+    "hibrido": "N02"
+  },
+  {
+    "q": "Existe faixa acima de 20?",
+    "alvo": "N02",
+    "grupo": "treino",
+    "word": "N02",
+    "char_wb": "N02",
+    "lexico": "N02",
+    "hash": "N02",
+    "hibrido": "N02"
+  },
+  {
+    "q": "Qual o preço progressivo?",
+    "alvo": "N02",
+    "grupo": "treino",
+    "word": "N02",
+    "char_wb": "N02",
+    "lexico": "REVER",
+    "hash": "N01",
+    "hibrido": "N01"
+  },
+  {
+    "q": "Quanto vale a parcela acima de vinte?",
+    "alvo": "N02",
+    "grupo": "treino",
+    "word": "N02",
+    "char_wb": "N02",
+    "lexico": "N02",
+    "hash": "N02",
+    "hibrido": "N02"
+  },
+  {
+    "q": "Como distribuir o consumo em faixas?",
+    "alvo": "N02",
+    "grupo": "validacao",
+    "word": "N01",
+    "char_wb": "N02",
+    "lexico": "N01",
+    "hash": "N01",
+    "hibrido": "N01"
+  },
+  {
+    "q": "Qual o preço da segunda parcela de volume?",
+    "alvo": "N02",
+    "grupo": "validacao",
+    "word": "N02",
+    "char_wb": "N02",
+    "lexico": "N01",
+    "hash": "N01",
+    "hibrido": "N02"
+  },
+  {
+    "q": "Qual o valor na terceira faixa?",
+    "alvo": "N02",
+    "grupo": "validacao",
+    "word": "N02",
+    "char_wb": "N02",
+    "lexico": "N02",
+    "hash": "N02",
+    "hibrido": "N02"
+  },
+  {
+    "q": "Dez metros iniciais custam quanto?",
+    "alvo": "N02",
+    "grupo": "validacao",
+    "word": "N02",
+    "char_wb": "N02",
+    "lexico": "N01",
+    "hash": "N01",
+    "hibrido": "N01"
+  },
+  {
+    "q": "Como tarifar o excedente de 10?",
+    "alvo": "N02",
+    "grupo": "teste",
+    "word": "N02",
+    "char_wb": "N02",
+    "lexico": "N02",
+    "hash": "N02",
+    "hibrido": "N02"
+  },
+  {
+    "q": "Quando começa a segunda faixa?",
+    "alvo": "N02",
+    "grupo": "teste",
+    "word": "N02",
+    "char_wb": "N02",
+    "lexico": "N02",
+    "hash": "N02",
+    "hibrido": "N02"
+  },
+  {
+    "q": "Como funcionam as faixas progressivas?",
+    "alvo": "N02",
+    "grupo": "teste",
+    "word": "N04",
+    "char_wb": "N02",
+    "lexico": "N02",
+    "hash": "N02",
+    "hibrido": "N02"
+  },
+  {
+    "q": "Qual o custo dos primeiros metros cúbicos?",
+    "alvo": "N02",
+    "grupo": "teste",
+    "word": "N02",
+    "char_wb": "N02",
+    "lexico": "N01",
+    "hash": "N01",
+    "hibrido": "N01"
+  },
+  {
+    "q": "Existe tarifa fixa?",
+    "alvo": "N03",
+    "grupo": "treino",
+    "word": "N03",
+    "char_wb": "N03",
+    "lexico": "N03",
+    "hash": "N03",
+    "hibrido": "N03"
+  },
+  {
+    "q": "Quanto custa disponibilidade?",
+    "alvo": "N03",
+    "grupo": "treino",
+    "word": "N03",
+    "char_wb": "N03",
+    "lexico": "N03",
+    "hash": "N03",
+    "hibrido": "N03"
+  },
+  {
+    "q": "Há multa?",
+    "alvo": "N03",
+    "grupo": "treino",
+    "word": "N03",
+    "char_wb": "N03",
+    "lexico": "N03",
+    "hash": "N03",
+    "hibrido": "N03"
+  },
+  {
+    "q": "Preciso pagar imposto?",
+    "alvo": "N03",
+    "grupo": "treino",
+    "word": "N03",
+    "char_wb": "N03",
+    "lexico": "N03",
+    "hash": "N03",
+    "hibrido": "N03"
+  },
+  {
+    "q": "Qual o total esperado?",
+    "alvo": "N03",
+    "grupo": "treino",
+    "word": "N03",
+    "char_wb": "N03",
+    "lexico": "N04",
+    "hash": "N01",
+    "hibrido": "N04"
+  },
+  {
+    "q": "Há desconto na fatura?",
+    "alvo": "N03",
+    "grupo": "treino",
+    "word": "N03",
+    "char_wb": "N03",
+    "lexico": "N03",
+    "hash": "N03",
+    "hibrido": "N03"
+  },
+  {
+    "q": "Como representar centavos?",
+    "alvo": "N03",
+    "grupo": "treino",
+    "word": "N03",
+    "char_wb": "N03",
+    "lexico": "N03",
+    "hash": "N03",
+    "hibrido": "N03"
+  },
+  {
+    "q": "Quantas casas decimais devo usar?",
+    "alvo": "N03",
+    "grupo": "treino",
+    "word": "N03",
+    "char_wb": "N03",
+    "lexico": "N03",
+    "hash": "N03",
+    "hibrido": "N03"
+  },
+  {
+    "q": "Quanto pago com consumo zero?",
+    "alvo": "N03",
+    "grupo": "validacao",
+    "word": "N01",
+    "char_wb": "N03",
+    "lexico": "N03",
+    "hash": "N03",
+    "hibrido": "N03"
+  },
+  {
+    "q": "Como somar a parcela fixa?",
+    "alvo": "N03",
+    "grupo": "validacao",
+    "word": "N03",
+    "char_wb": "N02",
+    "lexico": "N03",
+    "hash": "N03",
+    "hibrido": "N03"
+  },
+  {
+    "q": "Qual a taxa de disponibilidade?",
+    "alvo": "N03",
+    "grupo": "validacao",
+    "word": "N03",
+    "char_wb": "N03",
+    "lexico": "N03",
+    "hash": "N03",
+    "hibrido": "N03"
+  },
+  {
+    "q": "O valor cobrado pode ser negativo?",
+    "alvo": "N03",
+    "grupo": "validacao",
+    "word": "N01",
+    "char_wb": "N01",
+    "lexico": "N03",
+    "hash": "N03",
+    "hibrido": "N03"
+  },
+  {
+    "q": "Entram juros no cálculo?",
+    "alvo": "N03",
+    "grupo": "teste",
+    "word": "N03",
+    "char_wb": "N01",
+    "lexico": "N04",
+    "hash": "N04",
+    "hibrido": "N04"
+  },
+  {
+    "q": "Sem consumir pago algo fixo?",
+    "alvo": "N03",
+    "grupo": "teste",
+    "word": "N03",
+    "char_wb": "N01",
+    "lexico": "N04",
+    "hash": "N04",
+    "hibrido": "N04"
+  },
+  {
+    "q": "Há imposto sobre as faixas?",
+    "alvo": "N03",
+    "grupo": "teste",
+    "word": "N03",
+    "char_wb": "N03",
+    "lexico": "N03",
+    "hash": "N03",
+    "hibrido": "N03"
+  },
+  {
+    "q": "O total inclui disponibilidade?",
+    "alvo": "N03",
+    "grupo": "teste",
+    "word": "N03",
+    "char_wb": "N03",
+    "lexico": "N03",
+    "hash": "N01",
+    "hibrido": "N03"
+  },
+  {
+    "q": "Qual a tolerância?",
+    "alvo": "N04",
+    "grupo": "treino",
+    "word": "N04",
+    "char_wb": "N04",
+    "lexico": "N04",
+    "hash": "N04",
+    "hibrido": "N04"
+  },
+  {
+    "q": "Quando revisar a fatura?",
+    "alvo": "N04",
+    "grupo": "treino",
+    "word": "N04",
+    "char_wb": "N04",
+    "lexico": "REVER",
+    "hash": "REVER",
+    "hibrido": "REVER"
+  },
+  {
+    "q": "Como verificar divergência?",
+    "alvo": "N04",
+    "grupo": "treino",
+    "word": "N04",
+    "char_wb": "N04",
+    "lexico": "REVER",
+    "hash": "N04",
+    "hibrido": "N04"
+  },
+  {
+    "q": "Que significa diferença positiva?",
+    "alvo": "N04",
+    "grupo": "treino",
+    "word": "N04",
+    "char_wb": "N04",
+    "lexico": "N04",
+    "hash": "N04",
+    "hibrido": "N04"
+  },
+  {
+    "q": "Como saber se confere?",
+    "alvo": "N04",
+    "grupo": "treino",
+    "word": "N04",
+    "char_wb": "N04",
+    "lexico": "N04",
+    "hash": "N04",
+    "hibrido": "N04"
+  },
+  {
+    "q": "Aceita um centavo de diferença?",
+    "alvo": "N04",
+    "grupo": "treino",
+    "word": "N04",
+    "char_wb": "N04",
+    "lexico": "N04",
+    "hash": "N04",
+    "hibrido": "N04"
+  },
+  {
+    "q": "O que significa DIVERGE?",
+    "alvo": "N04",
+    "grupo": "treino",
+    "word": "N04",
+    "char_wb": "N04",
+    "lexico": "N04",
+    "hash": "N04",
+    "hibrido": "N04"
+  },
+  {
+    "q": "Existe revisão humana?",
+    "alvo": "N04",
+    "grupo": "treino",
+    "word": "N04",
+    "char_wb": "N04",
+    "lexico": "N04",
+    "hash": "N04",
+    "hibrido": "N04"
+  },
+  {
+    "q": "Como interpretar cobrança a maior?",
+    "alvo": "N04",
+    "grupo": "validacao",
+    "word": "N04",
+    "char_wb": "N01",
+    "lexico": "N04",
+    "hash": "N04",
+    "hibrido": "N04"
+  },
+  {
+    "q": "Quando suspender o cálculo?",
+    "alvo": "N04",
+    "grupo": "validacao",
+    "word": "N04",
+    "char_wb": "N01",
+    "lexico": "N04",
+    "hash": "N04",
+    "hibrido": "N04"
+  },
+  {
+    "q": "Qual o limite de tolerância?",
+    "alvo": "N04",
+    "grupo": "validacao",
+    "word": "N04",
+    "char_wb": "N04",
+    "lexico": "N04",
+    "hash": "N04",
+    "hibrido": "N04"
+  },
+  {
+    "q": "Por que confirmar os campos?",
+    "alvo": "N04",
+    "grupo": "validacao",
+    "word": "N01",
+    "char_wb": "N04",
+    "lexico": "N04",
+    "hash": "N04",
+    "hibrido": "N04"
+  },
+  {
+    "q": "Qual a tolerância em centavos?",
+    "alvo": "N04",
+    "grupo": "teste",
+    "word": "N04",
+    "char_wb": "N04",
+    "lexico": "N04",
+    "hash": "N03",
+    "hibrido": "N04"
+  },
+  {
+    "q": "O sinal positivo significa o quê?",
+    "alvo": "N04",
+    "grupo": "teste",
+    "word": "N04",
+    "char_wb": "N04",
+    "lexico": "N04",
+    "hash": "N04",
+    "hibrido": "N04"
+  },
+  {
+    "q": "Quando pedir revisão humana?",
+    "alvo": "N04",
+    "grupo": "teste",
+    "word": "N04",
+    "char_wb": "N04",
+    "lexico": "N04",
+    "hash": "N04",
+    "hibrido": "N04"
+  },
+  {
+    "q": "Com um centavo de diferença confere?",
+    "alvo": "N04",
+    "grupo": "teste",
+    "word": "N04",
+    "char_wb": "N04",
+    "lexico": "N04",
+    "hash": "N04",
+    "hibrido": "N04"
+  }
+]

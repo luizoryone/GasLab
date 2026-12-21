@@ -1,0 +1,325 @@
+{
+  "modelo": "qwen3:4b",
+  "linhas": [
+    {
+      "pergunta": "Como apurar o volume declarado?",
+      "alvo": "N01",
+      "metodo": "extrato",
+      "resposta": "EXTRATO | N01.2 | O consumo é a leitura atual menos a leitura anterior. Exija igualdade com o volume declarado.",
+      "acerto": true,
+      "reserva": false,
+      "revisao": false,
+      "ms": 3
+    },
+    {
+      "pergunta": "Como apurar o volume declarado?",
+      "alvo": "N01",
+      "metodo": "modelo",
+      "resposta": "RESERVA (ConnectionRefusedError) | N01.2 | O consumo é a leitura atual menos a leitura anterior. Exija igualdade com o volume declarado.",
+      "acerto": true,
+      "reserva": true,
+      "revisao": false,
+      "ms": 2036
+    },
+    {
+      "pergunta": "Se a leitura regredir o que acontece?",
+      "alvo": "N01",
+      "metodo": "extrato",
+      "resposta": "EXTRATO | N01.2 | O consumo é a leitura atual menos a leitura anterior. Exija igualdade com o volume declarado.",
+      "acerto": true,
+      "reserva": false,
+      "revisao": false,
+      "ms": 3
+    },
+    {
+      "pergunta": "Se a leitura regredir o que acontece?",
+      "alvo": "N01",
+      "metodo": "modelo",
+      "resposta": "RESERVA (ConnectionRefusedError) | N01.2 | O consumo é a leitura atual menos a leitura anterior. Exija igualdade com o volume declarado.",
+      "acerto": true,
+      "reserva": true,
+      "revisao": false,
+      "ms": 2040
+    },
+    {
+      "pergunta": "Posso informar frações de metro cúbico?",
+      "alvo": "N01",
+      "metodo": "extrato",
+      "resposta": "EXTRATO | N01.1 | A classe residencial usa as leituras inteiras do medidor em metros cúbicos (m³).",
+      "acerto": true,
+      "reserva": false,
+      "revisao": false,
+      "ms": 6
+    },
+    {
+      "pergunta": "Posso informar frações de metro cúbico?",
+      "alvo": "N01",
+      "metodo": "modelo",
+      "resposta": "RESERVA (ConnectionRefusedError) | N01.1 | A classe residencial usa as leituras inteiras do medidor em metros cúbicos (m³).",
+      "acerto": true,
+      "reserva": true,
+      "revisao": false,
+      "ms": 2019
+    },
+    {
+      "pergunta": "Em quais meses vale a norma?",
+      "alvo": "N01",
+      "metodo": "extrato",
+      "resposta": "REVISAR | evidência insuficiente",
+      "acerto": false,
+      "reserva": false,
+      "revisao": true,
+      "ms": 6
+    },
+    {
+      "pergunta": "Em quais meses vale a norma?",
+      "alvo": "N01",
+      "metodo": "modelo",
+      "resposta": "REVISAR | evidência insuficiente",
+      "acerto": false,
+      "reserva": false,
+      "revisao": true,
+      "ms": 2
+    },
+    {
+      "pergunta": "Como tarifar o excedente de 10?",
+      "alvo": "N02",
+      "metodo": "extrato",
+      "resposta": "EXTRATO | N02.2 | A segunda faixa cobre somente o excedente de 10 até 20 m³ a R$ 4,00 por m³.",
+      "acerto": true,
+      "reserva": false,
+      "revisao": false,
+      "ms": 2
+    },
+    {
+      "pergunta": "Como tarifar o excedente de 10?",
+      "alvo": "N02",
+      "metodo": "modelo",
+      "resposta": "RESERVA (ConnectionRefusedError) | N02.2 | A segunda faixa cobre somente o excedente de 10 até 20 m³ a R$ 4,00 por m³.",
+      "acerto": true,
+      "reserva": true,
+      "revisao": false,
+      "ms": 2033
+    },
+    {
+      "pergunta": "Quando começa a segunda faixa?",
+      "alvo": "N02",
+      "metodo": "extrato",
+      "resposta": "EXTRATO | N02.2 | A segunda faixa cobre somente o excedente de 10 até 20 m³ a R$ 4,00 por m³.",
+      "acerto": true,
+      "reserva": false,
+      "revisao": false,
+      "ms": 6
+    },
+    {
+      "pergunta": "Quando começa a segunda faixa?",
+      "alvo": "N02",
+      "metodo": "modelo",
+      "resposta": "RESERVA (ConnectionRefusedError) | N02.2 | A segunda faixa cobre somente o excedente de 10 até 20 m³ a R$ 4,00 por m³.",
+      "acerto": true,
+      "reserva": true,
+      "revisao": false,
+      "ms": 2026
+    },
+    {
+      "pergunta": "Como funcionam as faixas progressivas?",
+      "alvo": "N02",
+      "metodo": "extrato",
+      "resposta": "EXTRATO | N02.1 | A primeira faixa cobre os primeiros 10 m³ a R$ 3,00 por m³.",
+      "acerto": true,
+      "reserva": false,
+      "revisao": false,
+      "ms": 6
+    },
+    {
+      "pergunta": "Como funcionam as faixas progressivas?",
+      "alvo": "N02",
+      "metodo": "modelo",
+      "resposta": "RESERVA (ConnectionRefusedError) | N02.1 | A primeira faixa cobre os primeiros 10 m³ a R$ 3,00 por m³.",
+      "acerto": true,
+      "reserva": true,
+      "revisao": false,
+      "ms": 2024
+    },
+    {
+      "pergunta": "Qual o custo dos primeiros metros cúbicos?",
+      "alvo": "N02",
+      "metodo": "extrato",
+      "resposta": "EXTRATO | N01.1 | A classe residencial usa as leituras inteiras do medidor em metros cúbicos (m³).",
+      "acerto": false,
+      "reserva": false,
+      "revisao": false,
+      "ms": 2
+    },
+    {
+      "pergunta": "Qual o custo dos primeiros metros cúbicos?",
+      "alvo": "N02",
+      "metodo": "modelo",
+      "resposta": "RESERVA (ConnectionRefusedError) | N01.1 | A classe residencial usa as leituras inteiras do medidor em metros cúbicos (m³).",
+      "acerto": false,
+      "reserva": true,
+      "revisao": false,
+      "ms": 2017
+    },
+    {
+      "pergunta": "Entram juros no cálculo?",
+      "alvo": "N03",
+      "metodo": "extrato",
+      "resposta": "EXTRATO | N04.3 | Sem confirmação dos campos, com regra ausente ou fora da vigência, suspenda o cálculo para revisão humana.",
+      "acerto": false,
+      "reserva": false,
+      "revisao": false,
+      "ms": 6
+    },
+    {
+      "pergunta": "Entram juros no cálculo?",
+      "alvo": "N03",
+      "metodo": "modelo",
+      "resposta": "RESERVA (ConnectionRefusedError) | N04.3 | Sem confirmação dos campos, com regra ausente ou fora da vigência, suspenda o cálculo para revisão humana.",
+      "acerto": false,
+      "reserva": true,
+      "revisao": false,
+      "ms": 2019
+    },
+    {
+      "pergunta": "Sem consumir pago algo fixo?",
+      "alvo": "N03",
+      "metodo": "extrato",
+      "resposta": "EXTRATO | N04.3 | Sem confirmação dos campos, com regra ausente ou fora da vigência, suspenda o cálculo para revisão humana.",
+      "acerto": false,
+      "reserva": false,
+      "revisao": false,
+      "ms": 6
+    },
+    {
+      "pergunta": "Sem consumir pago algo fixo?",
+      "alvo": "N03",
+      "metodo": "modelo",
+      "resposta": "RESERVA (ConnectionRefusedError) | N04.3 | Sem confirmação dos campos, com regra ausente ou fora da vigência, suspenda o cálculo para revisão humana.",
+      "acerto": false,
+      "reserva": true,
+      "revisao": false,
+      "ms": 2007
+    },
+    {
+      "pergunta": "Há imposto sobre as faixas?",
+      "alvo": "N03",
+      "metodo": "extrato",
+      "resposta": "EXTRATO | N03.2 | O valor esperado é a soma das faixas e da parcela fixa. Não há imposto, desconto, multa ou juros nesta simulação.",
+      "acerto": true,
+      "reserva": false,
+      "revisao": false,
+      "ms": 2
+    },
+    {
+      "pergunta": "Há imposto sobre as faixas?",
+      "alvo": "N03",
+      "metodo": "modelo",
+      "resposta": "RESERVA (ConnectionRefusedError) | N03.2 | O valor esperado é a soma das faixas e da parcela fixa. Não há imposto, desconto, multa ou juros nesta simulação.",
+      "acerto": true,
+      "reserva": true,
+      "revisao": false,
+      "ms": 2038
+    },
+    {
+      "pergunta": "O total inclui disponibilidade?",
+      "alvo": "N03",
+      "metodo": "extrato",
+      "resposta": "EXTRATO | N03.1 | Some uma tarifa fixa de disponibilidade de R$ 8,00 por mês, inclusive com consumo zero.",
+      "acerto": true,
+      "reserva": false,
+      "revisao": false,
+      "ms": 3
+    },
+    {
+      "pergunta": "O total inclui disponibilidade?",
+      "alvo": "N03",
+      "metodo": "modelo",
+      "resposta": "RESERVA (ConnectionRefusedError) | N03.1 | Some uma tarifa fixa de disponibilidade de R$ 8,00 por mês, inclusive com consumo zero.",
+      "acerto": true,
+      "reserva": true,
+      "revisao": false,
+      "ms": 2048
+    },
+    {
+      "pergunta": "Qual a tolerância em centavos?",
+      "alvo": "N04",
+      "metodo": "extrato",
+      "resposta": "EXTRATO | N04.2 | A tolerância é de um centavo, inclusive. Até esse limite em módulo, registre CONFERE. Acima, registre DIVERGE.",
+      "acerto": true,
+      "reserva": false,
+      "revisao": false,
+      "ms": 6
+    },
+    {
+      "pergunta": "Qual a tolerância em centavos?",
+      "alvo": "N04",
+      "metodo": "modelo",
+      "resposta": "RESERVA (ConnectionRefusedError) | N04.2 | A tolerância é de um centavo, inclusive. Até esse limite em módulo, registre CONFERE. Acima, registre DIVERGE.",
+      "acerto": true,
+      "reserva": true,
+      "revisao": false,
+      "ms": 2041
+    },
+    {
+      "pergunta": "O sinal positivo significa o quê?",
+      "alvo": "N04",
+      "metodo": "extrato",
+      "resposta": "EXTRATO | N04.1 | Calcule a diferença assinada subtraindo o total esperado do cobrado. Sinal positivo indica cobrança a maior.",
+      "acerto": true,
+      "reserva": false,
+      "revisao": false,
+      "ms": 6
+    },
+    {
+      "pergunta": "O sinal positivo significa o quê?",
+      "alvo": "N04",
+      "metodo": "modelo",
+      "resposta": "RESERVA (ConnectionRefusedError) | N04.1 | Calcule a diferença assinada subtraindo o total esperado do cobrado. Sinal positivo indica cobrança a maior.",
+      "acerto": true,
+      "reserva": true,
+      "revisao": false,
+      "ms": 2014
+    },
+    {
+      "pergunta": "Quando pedir revisão humana?",
+      "alvo": "N04",
+      "metodo": "extrato",
+      "resposta": "EXTRATO | N04.3 | Sem confirmação dos campos, com regra ausente ou fora da vigência, suspenda o cálculo para revisão humana.",
+      "acerto": true,
+      "reserva": false,
+      "revisao": false,
+      "ms": 4
+    },
+    {
+      "pergunta": "Quando pedir revisão humana?",
+      "alvo": "N04",
+      "metodo": "modelo",
+      "resposta": "RESERVA (ConnectionRefusedError) | N04.3 | Sem confirmação dos campos, com regra ausente ou fora da vigência, suspenda o cálculo para revisão humana.",
+      "acerto": true,
+      "reserva": true,
+      "revisao": false,
+      "ms": 2020
+    },
+    {
+      "pergunta": "Com um centavo de diferença confere?",
+      "alvo": "N04",
+      "metodo": "extrato",
+      "resposta": "EXTRATO | N04.2 | A tolerância é de um centavo, inclusive. Até esse limite em módulo, registre CONFERE. Acima, registre DIVERGE.",
+      "acerto": true,
+      "reserva": false,
+      "revisao": false,
+      "ms": 5
+    },
+    {
+      "pergunta": "Com um centavo de diferença confere?",
+      "alvo": "N04",
+      "metodo": "modelo",
+      "resposta": "RESERVA (ConnectionRefusedError) | N04.2 | A tolerância é de um centavo, inclusive. Até esse limite em módulo, registre CONFERE. Acima, registre DIVERGE.",
+      "acerto": true,
+      "reserva": true,
+      "revisao": false,
+      "ms": 2020
+    }
+  ]
+}

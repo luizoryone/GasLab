@@ -1,0 +1,75 @@
+{
+  "validacao": {
+    "lexico": {
+      "acertos": 13,
+      "macro_f1": 0.7818,
+      "kappa": 0.75
+    },
+    "hash": {
+      "acertos": 13,
+      "macro_f1": 0.7818,
+      "kappa": 0.75
+    },
+    "hibrido": {
+      "acertos": 14,
+      "macro_f1": 0.8667,
+      "kappa": 0.8333
+    },
+    "word": {
+      "acertos": 12,
+      "macro_f1": 0.7619,
+      "kappa": 0.6667
+    },
+    "char_wb": {
+      "acertos": 12,
+      "macro_f1": 0.7374,
+      "kappa": 0.6667
+    },
+    "hash_vs_hibrido": {
+      "so_A": 0,
+      "so_B": 1,
+      "p": 1,
+      "intervalo_B_menos_A": [
+        0.0,
+        0.1875
+      ]
+    }
+  },
+  "teste": {
+    "lexico": {
+      "acertos": 11,
+      "macro_f1": 0.7238,
+      "kappa": 0.6
+    },
+    "hash": {
+      "acertos": 10,
+      "macro_f1": 0.6042,
+      "kappa": 0.5
+    },
+    "hibrido": {
+      "acertos": 12,
+      "macro_f1": 0.7417,
+      "kappa": 0.6667
+    },
+    "word": {
+      "acertos": 13,
+      "macro_f1": 0.8056,
+      "kappa": 0.75
+    },
+    "char_wb": {
+      "acertos": 13,
+      "macro_f1": 0.8056,
+      "kappa": 0.75
+    },
+    "hash_vs_hibrido": {
+      "so_A": 0,
+      "so_B": 2,
+      "p": 0.5,
+      "intervalo_B_menos_A": [
+        0.0,
+        0.3125
+      ]
+    }
+  },
+  "faturas_estruturadas": 60
+}

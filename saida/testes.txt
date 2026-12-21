@@ -1,0 +1,17 @@
+test_abstencao (test_lab.Laboratorio.test_abstencao) ... ok
+test_auditor (test_lab.Laboratorio.test_auditor) ... ok
+test_centavos (test_lab.Laboratorio.test_centavos) ... ok
+test_congelado (test_lab.Laboratorio.test_congelado) ... ok
+test_fonte (test_lab.Laboratorio.test_fonte) ... ok
+test_fronteiras (test_lab.Laboratorio.test_fronteiras) ... ok
+test_invalido (test_lab.Laboratorio.test_invalido) ... ok
+test_laudo (test_lab.Laboratorio.test_laudo) ... ok
+test_leitura (test_lab.Laboratorio.test_leitura) ... ok
+test_local_simulado (test_lab.Laboratorio.test_local_simulado) ... ok
+test_revisao (test_lab.Laboratorio.test_revisao) ... ok
+test_vetor (test_lab.Laboratorio.test_vetor) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.020s
+
+OK

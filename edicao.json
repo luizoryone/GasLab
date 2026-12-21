@@ -1,0 +1,62 @@
+{
+  "N01": {
+    "corpo": {
+      "id": "N01",
+      "titulo": "Medição e vigência",
+      "pergunta": "Como determinar o volume consumido?",
+      "itens": [
+        "A classe residencial usa as leituras inteiras do medidor em metros cúbicos (m³).",
+        "O consumo é a leitura atual menos a leitura anterior. Exija igualdade com o volume declarado.",
+        "A competência vai de janeiro a dezembro de 2026. Leituras negativas, regressão ou dados incompatíveis exigem revisão."
+      ],
+      "exemplo": "Medidor anterior em 120 e atual em 145. A diferença é 25 m³. Se a fatura informar 24 m³, interrompa a análise."
+    },
+    "embeddedHash": "5f5a3b30ec06bfcf3ec081c63ae2cd1695580dd9d8be2763227eb108bdf1b062",
+    "arquivo": "b0b3af7acf29b91f2b31d479caf7256a4d63c56ea95bfda040b79b60d83b89e5"
+  },
+  "N02": {
+    "corpo": {
+      "id": "N02",
+      "titulo": "Faixas progressivas",
+      "pergunta": "Quanto custa cada parte do consumo?",
+      "itens": [
+        "A primeira faixa cobre os primeiros 10 m³ a R$ 3,00 por m³.",
+        "A segunda faixa cobre somente o excedente de 10 até 20 m³ a R$ 4,00 por m³.",
+        "A terceira faixa cobra R$ 5,00 por m³ apenas sobre a parcela acima de 20 m³. Some as parcelas."
+      ],
+      "exemplo": "Para 25 m³, distribua 10, 10 e 5 m³. As parcelas são R$ 30,00, R$ 40,00 e R$ 25,00. O subtotal é R$ 95,00."
+    },
+    "embeddedHash": "b7de149ab397225209c379161b0e3f78f05e966f51bb22b48a7ec720826e4323",
+    "arquivo": "5afa75a2a2a78ce65485bb4c9a4c1c3d73237668589d3e49805961a20e0dd08e"
+  },
+  "N03": {
+    "corpo": {
+      "id": "N03",
+      "titulo": "Parcela fixa e total",
+      "pergunta": "O que se soma à parte variável?",
+      "itens": [
+        "Some uma tarifa fixa de disponibilidade de R$ 8,00 por mês, inclusive com consumo zero.",
+        "O valor esperado é a soma das faixas e da parcela fixa. Não há imposto, desconto, multa ou juros nesta simulação.",
+        "Calcule em centavos inteiros. O valor cobrado é não negativo e tem duas casas decimais."
+      ],
+      "exemplo": "Com subtotal de R$ 95,00 e disponibilidade de R$ 8,00, o total esperado é R$ 103,00. Sem consumo, permanece R$ 8,00."
+    },
+    "embeddedHash": "5ffc5ffb5f3922ad30c6000bac7a35fcf83e370581ff65e8d4e1f05008ef401e",
+    "arquivo": "080ca7ace648e1d4daa20701de027f645ca1fa86369478c24ac70b872f058457"
+  },
+  "N04": {
+    "corpo": {
+      "id": "N04",
+      "titulo": "Conferência e revisão",
+      "pergunta": "Quando sinalizar uma divergência?",
+      "itens": [
+        "Calcule a diferença assinada subtraindo o total esperado do cobrado. Sinal positivo indica cobrança a maior.",
+        "A tolerância é de um centavo, inclusive. Até esse limite em módulo, registre CONFERE. Acima, registre DIVERGE.",
+        "Sem confirmação dos campos, com regra ausente ou fora da vigência, suspenda o cálculo para revisão humana."
+      ],
+      "exemplo": "Com R$ 106,00 cobrados e R$ 103,00 esperados, há R$ 3,00 a maior. Com R$ 103,01, registre CONFERE e preserve a diferença."
+    },
+    "embeddedHash": "db725395355215b0330810ea7daa9bb1714e9d97445891d5b65bf470eb407fd3",
+    "arquivo": "a8bb4b2e68ecea6f197cf4d0c879b4b724db59ec96837a4f0f0e3250449997ed"
+  }
+}

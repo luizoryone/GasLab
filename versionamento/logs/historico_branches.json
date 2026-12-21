@@ -1,0 +1,17 @@
+{
+  "gerado_em": "2026-12-21T15:59:00-03:00",
+  "repositorio": "F:\\CURSOEMCURSO\\GasLab",
+  "inicializado": false,
+  "mensagem": "Este diretorio ainda nao e um repositorio Git inicializado. Siga o manual versionamento/01_manual_setup_git_github_e_dois_usuarios.md para executar 'git init -b main' e realizar o primeiro commit.",
+  "branch_atual": null,
+  "branches": [],
+  "remotos": [],
+  "em_andamento": {
+    "em_staging": [],
+    "modificados": [],
+    "nao_rastreados": []
+  },
+  "commits_exclusivos_da_branch": [],
+  "historico_concluido": [],
+  "resumo_colaboradores": {}
+}

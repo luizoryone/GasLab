@@ -1,0 +1,6 @@
+treino 6 36 175 31 328.0
+treino 11 36 151 20 352.5
+validacao 6 12 60 12 316.5
+validacao 11 12 50 6 349.5
+teste 6 12 57 9 308.0
+teste 11 12 46 6 353.5

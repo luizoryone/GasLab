@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GasLab · Painel de Auditoria Tarifária (MVP v1)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container topo-conteudo">
+      <div>
+        <span class="selo">GÁS LAB · FASE 2 · CI/CD EM EQUIPE</span>
+        <h1>Conferidor Determinístico de Fatura Residencial</h1>
+        <p class="subtitulo">
+          Simulação didática fiel às normas <strong>N01–N04 (vigência 2026)</strong>.
+          Cálculo em centavos inteiros com confirmação humana obrigatória. Não usar em cobranças reais.
+        </p>
+      </div>
+      <div class="badge-versao" id="badge-versao" aria-label="Versão do painel">
+        MVP v1.0 · Base
+      </div>
+    </div>
+  </header>
+
+  <main class="container grade">
+    <!-- Bloco 1: Entrada de Fatos e Portão Humano -->
+    <section class="cartao" aria-labelledby="titulo-entrada">
+      <div class="cabecalho-cartao">
+        <h2 id="titulo-entrada">1. Fatos da Fatura (N01)</h2>
+        <div class="atalhos-exemplos">
+          <button type="button" class="btn-secundario" id="btn-exemplo-celina">Carregar Celina (25 m³)</button>
+          <button type="button" class="btn-secundario" id="btn-exemplo-g052">Carregar G052 (10 m³)</button>
+          <!-- INCREMENTO FUTURO (Tarefa 3B - emirados2000@hotmail.com no Edge / VS Code Online):
+               Adicionar botão de exemplo "Carregar Consumo Zero (0 m³)" e preset correspondente em app.js -->
+        </div>
+      </div>
+
+      <form id="form-fatura" novalidate>
+        <div class="campos-duplos">
+          <label class="campo">
+            <span>Mês de Competência (AAAA-MM)</span>
+            <input type="text" id="mes" name="mes" value="2026-11" placeholder="2026-11" required>
+          </label>
+          <label class="campo">
+            <span>Valor Cobrado na Fatura (R$)</span>
+            <input type="text" id="cobrado" name="cobrado" value="106.00" placeholder="106.00" required>
+          </label>
+        </div>
+
+        <div class="campos-triplos">
+          <label class="campo">
+            <span>Leitura Anterior (m³)</span>
+            <input type="number" id="anterior" name="anterior" value="120" min="0" step="1" required>
+          </label>
+          <label class="campo">
+            <span>Leitura Atual (m³)</span>
+            <input type="number" id="atual" name="atual" value="145" min="0" step="1" required>
+          </label>
+          <label class="campo">
+            <span>Consumo Declarado (m³)</span>
+            <input type="number" id="consumo" name="consumo" value="25" min="0" step="1" required>
+          </label>
+        </div>
+
+        <label class="portao-humano">
+          <input type="checkbox" id="confirmado" name="confirmado" checked>
+          <span>
+            <strong>Portão de Confirmação Humana (N04.3):</strong>
+            Confirmo visualmente que os cinco campos acima foram conferidos antes do cálculo.
+          </span>
+        </label>
+
+        <div class="acoes-form">
+          <button type="submit" class="btn-primario" id="btn-auditar">Auditar Fatura</button>
+          <button type="button" class="btn-terciario" id="btn-sincronizar-consumo">Calcular Consumo (Atual − Anterior)</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Bloco 2: Laudo Determinístico e Memória de Cálculo -->
+    <section class="cartao" aria-labelledby="titulo-laudo">
+      <div class="cabecalho-cartao">
+        <h2 id="titulo-laudo">2. Laudo Determinístico (N02–N04)</h2>
+        <span class="pill-status" id="pill-status">AGUARDANDO</span>
+      </div>
+
+      <div id="alerta-erro" class="alerta-erro oculto" role="alert"></div>
+
+      <div id="painel-resultado">
+        <div class="resumo-kpis">
+          <div class="kpi">
+            <span class="kpi-rotulo">Total Esperado</span>
+            <strong class="kpi-valor" id="kpi-esperado">R$ 103,00</strong>
+          </div>
+          <div class="kpi">
+            <span class="kpi-rotulo">Valor Cobrado</span>
+            <strong class="kpi-valor" id="kpi-cobrado">R$ 106,00</strong>
+          </div>
+          <div class="kpi">
+            <span class="kpi-rotulo">Diferença (Cobrado − Esperado)</span>
+            <strong class="kpi-valor" id="kpi-delta">R$ 3,00</strong>
+          </div>
+        </div>
+
+        <table class="tabela-parcelas" aria-label="Detalhamento das faixas tarifárias">
+          <thead>
+            <tr>
+              <th>Componente</th>
+              <th>Norma</th>
+              <th>Volume</th>
+              <th>Preço Unitário</th>
+              <th>Subtotal</th>
+            </tr>
+          </thead>
+          <tbody id="corpo-parcelas"></tbody>
+        </table>
+
+        <p class="explicacao-textual" id="explicacao-textual"></p>
+      </div>
+
+      <!-- INCREMENTO FUTURO (Modulo 4 - Tarefa 4A/4B):
+           Painel de Consulta Normativa (N01-N04) e Historico Local de Auditorias -->
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <span>GasLab · Motor Espelhado v1.0 (N01–N04 · Edição Didática 2026)</span>
+      <span>Fluxo Colaborativo: luizoryone@gmail.com (Local) ↔ emirados2000@hotmail.com (VS Code Online)</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+name: GasLab CI/CD - Validacao de Backend, Frontend e Governanca
+
+on:
+  push:
+    branches:
+      - main
+      - "feat/**"
+      - "fix/**"
+      - "docs/**"
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  backend-python-ci:
+    name: Backend Python (Motor, Busca, Rastreador e Testes)
+    runs-on: ubuntu-latest
+    steps:
+      - name: 1. Baixar codigo do repositorio (Checkout)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 2. Configurar Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 3. Executar suite completa de testes automatizados (unittest)
+        run: python -m unittest -v
+
+      - name: 4. Validar execucao deterministica do motor tarifario
+        run: |
+          python motor.py
+          python -c "import json, pathlib; d=json.loads(pathlib.Path('saida/laudo.json').read_text(encoding='utf8')); assert d['registro']['esperado']==10300 and d['registro']['status']=='DIVERGE', d; print('Laudo validado com sucesso:', d['registro']['status'])"
+
+      - name: 5. Validar busca normativa extrativa
+        run: |
+          python busca.py "Qual a tolerância em centavos?"
+
+      - name: 6. Executar rastreador de branches e historico Git
+        run: |
+          python rastreador_git.py --sem-salvar --limite 10
+
+  frontend-qualidade-ci:
+    name: Frontend MVP (HTML, CSS e JavaScript)
+    runs-on: ubuntu-latest
+    steps:
+      - name: 1. Baixar codigo do repositorio (Checkout)
+        uses: actions/checkout@v4
+
+      - name: 2. Configurar Node.js 20 para checagem de sintaxe JavaScript
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: 3. Verificar presenca e estrutura dos arquivos de Frontend
+        run: |
+          python3 -c "from pathlib import Path; arquivos=['frontend/index.html','frontend/styles.css','frontend/app.js']; faltando=[a for a in arquivos if not Path(a).is_file()]; assert not faltando, f'Arquivos ausentes: {faltando}'; html=Path('frontend/index.html').read_text(encoding='utf8'); assert 'styles.css' in html and 'app.js' in html, 'Referencias CSS/JS ausentes no HTML'; print('Estrutura Frontend OK:', arquivos)"
+
+      - name: 4. Validar sintaxe do JavaScript (node --check)
+        run: node --check frontend/app.js
+
+      - name: 5. Executar testes unitarios da regra tarifaria no JavaScript
+        run: |
+          node -e "const fs=require('fs'); const code=fs.readFileSync('frontend/app.js','utf8'); const fn=new Function(code + '; return { auditarFatura, REGRAS_2026 };'); const { auditarFatura } = fn(); const r1=auditarFatura({mes:'2026-11',anterior:120,atual:145,consumo:25,cobrado:'106.00'}); if(r1.esperado!==10300||r1.delta!==300||r1.status!=='DIVERGE') throw new Error('Falha Celina'); const r2=auditarFatura({mes:'2026-11',anterior:1005,atual:1015,consumo:10,cobrado:'38.00'}); if(r2.esperado!==3800||r2.delta!==0||r2.status!=='CONFERE') throw new Error('Falha G052'); const r3=auditarFatura({mes:'2026-01',anterior:10,atual:10,consumo:0,cobrado:'8.01'}); if(r3.esperado!==800||r3.delta!==1||r3.status!=='CONFERE') throw new Error('Falha tolerancia'); console.log('Testes JS Frontend aprovados (3/3): Celina, G052 e Tolerancia');"
+
+  governanca-pr-e-documentacao:
+    name: Governanca de Documentacao e Resumo CI
+    runs-on: ubuntu-latest
+    needs:
+      - backend-python-ci
+      - frontend-qualidade-ci
+    steps:
+      - name: 1. Baixar codigo do repositorio (Checkout)
+        uses: actions/checkout@v4
+
+      - name: 2. Conferir existencia dos manuais obrigatorios em versionamento/
+        run: |
+          python3 -c "from pathlib import Path; obrigatorios=['versionamento/00_planejamento_cicd_e_incrementos.md','versionamento/01_manual_setup_git_github_e_dois_usuarios.md','versionamento/02_manual_github_actions_cicd.md','versionamento/03_manual_frontend_v1_e_tarefas_alternadas.md','versionamento/04_manual_rastreador_git_e_logs.md']; faltando=[p for p in obrigatorios if not Path(p).is_file()]; assert not faltando, f'Manuais ausentes: {faltando}'; print('Documentacao de governanca verificada:', len(obrigatorios), 'manuais')"
+
+      - name: 3. Publicar resumo visual no GitHub Step Summary
+        run: |
+          echo "## Resumo da Execucao CI/CD do GasLab" >> "$GITHUB_STEP_SUMMARY"
+          echo "- **Evento disparador:** \`${{ github.event_name }}\`" >> "$GITHUB_STEP_SUMMARY"
+          echo "- **Branch / Ref:** \`${{ github.ref_name }}\`" >> "$GITHUB_STEP_SUMMARY"
+          echo "- **Autor (Actor):** \`${{ github.actor }}\`" >> "$GITHUB_STEP_SUMMARY"
+          echo "- **Commit SHA:** \`${{ github.sha }}\`" >> "$GITHUB_STEP_SUMMARY"
+          echo "- **Status dos Jobs Anteriores:** Backend Python e Frontend MVP aprovados." >> "$GITHUB_STEP_SUMMARY"

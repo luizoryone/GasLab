@@ -1,0 +1,1752 @@
+[
+  {
+    "arquivo": "treino/G001.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 426,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-01\nANTERIOR 138\nATUAL 138\nCONSUMO 0\n\nCOBRADO 8,00\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-01",
+      "anterior": 138,
+      "atual": 138,
+      "consumo": 0,
+      "cobrado": "8.00"
+    }
+  },
+  {
+    "arquivo": "treino/G001.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 330,
+    "acertos": 5,
+    "bruto": "GAS LAB\n\n/\n\nGOO1\n\nFATURA RESIDENCIAL\n\nSIMULACAO\n\n|\n\nMES\n\n2026-01\n\nANTERIOR\n\n138\n\nATUAL\n\n138\n\nCONSUMO\n\n0\n\nCOBRADO\n\n8,00\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-01",
+      "anterior": 138,
+      "atual": 138,
+      "consumo": 0,
+      "cobrado": "8.00"
+    }
+  },
+  {
+    "arquivo": "treino/G002.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 329,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-01\nANTERIOR 155\nATUAL 156\nCONSUMO 1\nCOBRADO 11,01\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-01",
+      "anterior": 155,
+      "atual": 156,
+      "consumo": 1,
+      "cobrado": "11.01"
+    }
+  },
+  {
+    "arquivo": "treino/G002.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 372,
+    "acertos": 3,
+    "bruto": "GAS LAB\n\n/\n\nGO002\n\nFATURA RESIDENCIAL\n\n|\n\nSIMULACAO\n\nMES\n\n2026-01\n\nANTERIOR\n\n155\n\nATUAL\n\n156\n\nCONSUMO\n\n11,01\n\nCOBRADO\n\nLeituras e consumo em m3 / Cobrado em reals\n",
+    "proposta": {
+      "mes": "2026-01",
+      "anterior": 155,
+      "atual": 156
+    }
+  },
+  {
+    "arquivo": "treino/G003.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 152,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL SIMULACAO\nMES 2026-01\nANTERIOR 172\nATUAL 181\nCONSUMO 9\nCOBRADO 34,98\n",
+    "proposta": {
+      "mes": "2026-01",
+      "anterior": 172,
+      "atual": 181,
+      "consumo": 9,
+      "cobrado": "34.98"
+    }
+  },
+  {
+    "arquivo": "treino/G003.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 156,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL\n\nSIMULACAO\n\nMES\n\n2026-01\n\nANTERIOR\n\n172\n\nATUAL\n\n181\n\nCONSUMO\n\n9\n\nCOBRADO\n\n34,98\n",
+    "proposta": {
+      "mes": "2026-01",
+      "anterior": 172,
+      "atual": 181,
+      "consumo": 9,
+      "cobrado": "34.98"
+    }
+  },
+  {
+    "arquivo": "treino/G004.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 304,
+    "acertos": 4,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-01\nANTERIOR 189\nATUAL 199\nCONSUMO 10\nCOBRADO 38 , 00\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-01",
+      "anterior": 189,
+      "atual": 199,
+      "consumo": 10
+    }
+  },
+  {
+    "arquivo": "treino/G004.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 357,
+    "acertos": 4,
+    "bruto": "GAS LAB\n\n/\n\nG004\n\nFATURA RESIDENCIAL\n\nSIMULACAO\n\n|\n\nMES\n\n2026-01\n\nANTERIOR\n\n189\n\nATUAL\n\n199\n\nCONSUMO\n\n10\n\nCOBRADO\n\n38 , 00\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-01",
+      "anterior": 189,
+      "atual": 199,
+      "consumo": 10
+    }
+  },
+  {
+    "arquivo": "treino/G005.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 378,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-01\nANTERIOR 206\nATUAL 217\nCONSUMO 11\nCOBRADO 43,00\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-01",
+      "anterior": 206,
+      "atual": 217,
+      "consumo": 11,
+      "cobrado": "43.00"
+    }
+  },
+  {
+    "arquivo": "treino/G005.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 423,
+    "acertos": 3,
+    "bruto": "GAS LAB\n\n/\n\nGOO5\n\nFATURA RESIDENCIAL\n\n|\n\nSIMULACAO\n\nMES\n\n2026-01\n\nANTERIOR\n\n206\n\nATUAL\n\n217\n\n11\n\nCONSUMO\n\n43 ,00\n\nCOBRADO\n\nLeituras e consumo em m3 / Cobrado em reals\n",
+    "proposta": {
+      "mes": "2026-01",
+      "anterior": 206,
+      "atual": 217
+    }
+  },
+  {
+    "arquivo": "treino/G006.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 156,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL SIMULACAO\nMES 2026-02\nANTERIOR 223\nATUAL 242\nCONSUMO 19\nCOBRADO 73,99\n",
+    "proposta": {
+      "mes": "2026-02",
+      "anterior": 223,
+      "atual": 242,
+      "consumo": 19,
+      "cobrado": "73.99"
+    }
+  },
+  {
+    "arquivo": "treino/G006.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 153,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL\n\nSIMULACAO\n\nMES\n\n2026-02\n\nANTERIOR\n\n223\n\nATUAL\n\n242\n\nCONSUMO\n\n19\n\nCOBRADO\n\n73,99\n",
+    "proposta": {
+      "mes": "2026-02",
+      "anterior": 223,
+      "atual": 242,
+      "consumo": 19,
+      "cobrado": "73.99"
+    }
+  },
+  {
+    "arquivo": "treino/G007.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 323,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-02\nANTERIOR 240\nATUAL 260\nCONSUMO 20\nCOBRADO 78,02\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-02",
+      "anterior": 240,
+      "atual": 260,
+      "consumo": 20,
+      "cobrado": "78.02"
+    }
+  },
+  {
+    "arquivo": "treino/G007.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 351,
+    "acertos": 5,
+    "bruto": "GAS LAB\n\n/\n\nG007\n\nFATURA RESIDENCIAL\n\nSIMULACAO\n\n|\n\nMES\n\n2026-02\n\nANTERIOR\n\n240\n\nATUAL\n\n260\n\nCONSUMO\n\n20\n\nCOBRADO\n\n78,02\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-02",
+      "anterior": 240,
+      "atual": 260,
+      "consumo": 20,
+      "cobrado": "78.02"
+    }
+  },
+  {
+    "arquivo": "treino/G008.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 345,
+    "acertos": 4,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-02\nANTERIOR 25/7\nATUAL 278\nCONSUMO 21\nCOBRADO 83,00\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-02",
+      "atual": 278,
+      "consumo": 21,
+      "cobrado": "83.00"
+    }
+  },
+  {
+    "arquivo": "treino/G008.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 373,
+    "acertos": 2,
+    "bruto": "GAS LAB\n\n/\n\nG008\n\nFATURA RESIDENCIAL\n\n|\n\nSIMULACAO\n\nMES\n\n2026-02\n\nANTERIOR\n\n25/7\n\nATUAL\n\n278\n\n21\n\nCONSUMO\n\n83 ,00\n\nCOBRADO\n\nLeituras e consumo em m3 / Cobrado em reals\n",
+    "proposta": {
+      "mes": "2026-02",
+      "atual": 278
+    }
+  },
+  {
+    "arquivo": "treino/G009.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 176,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL SIMULACAO\nMES 2026-02\nANTERIOR 274\nATUAL 299\nCONSUMO 25\nCOBRADO 106,00\n",
+    "proposta": {
+      "mes": "2026-02",
+      "anterior": 274,
+      "atual": 299,
+      "consumo": 25,
+      "cobrado": "106.00"
+    }
+  },
+  {
+    "arquivo": "treino/G009.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 184,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL\n\nSIMULACAO\n\nMES\n\n2026-02\n\nANTERIOR\n\n274\n\nATUAL\n\n299\n\nCONSUMO\n\n25\n\nCOBRADO\n\n106,00\n",
+    "proposta": {
+      "mes": "2026-02",
+      "anterior": 274,
+      "atual": 299,
+      "consumo": 25,
+      "cobrado": "106.00"
+    }
+  },
+  {
+    "arquivo": "treino/G010.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 324,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-02\nANTERIOR 291\nATUAL 321\nCONSUMO 30\nCOBRADO 127,50\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-02",
+      "anterior": 291,
+      "atual": 321,
+      "consumo": 30,
+      "cobrado": "127.50"
+    }
+  },
+  {
+    "arquivo": "treino/G010.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 341,
+    "acertos": 5,
+    "bruto": "GAS LAB\n\n/\n\nG010\n\nFATURA RESIDENCIAL\n\nSIMULACAO\n\n|\n\nMES\n\n2026-02\n\nANTERIOR\n\n291\n\nATUAL\n\n321\n\nCONSUMO\n\n30\n\nCOBRADO\n\n127,50\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-02",
+      "anterior": 291,
+      "atual": 321,
+      "consumo": 30,
+      "cobrado": "127.50"
+    }
+  },
+  {
+    "arquivo": "treino/G011.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 347,
+    "acertos": 4,
+    "bruto": "GASLAB / GO11\nFATURA RESIDENCIAL | SIMULACAO\nMES 2026-03\nANTERIOR 308\nATUAL 352\nCONSUMO 44\nCOBRADO 198 , 00\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-03",
+      "anterior": 308,
+      "atual": 352,
+      "consumo": 44
+    }
+  },
+  {
+    "arquivo": "treino/G011.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 379,
+    "acertos": 3,
+    "bruto": "GAS LAB\n\n/\n\nGO11\n\nFATURA RESIDENCIAL\n\n|\n\nSIMULACAO\n\nMES\n\n2026-03\n\nANTERIOR\n\n308\n\nATUAL\n\n352\n\n44\n\nCONSUMO\n\n198,00\n\nCOBRADO\n\nLeituras e consumo em m3 / Cobrado em reals\n",
+    "proposta": {
+      "mes": "2026-03",
+      "anterior": 308,
+      "atual": 352
+    }
+  },
+  {
+    "arquivo": "treino/G012.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 152,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL SIMULACAO\nMES 2026-03\nANTERIOR 325\nATUAL 395\nCONSUMO 70\nCOBRADO 328,10\n",
+    "proposta": {
+      "mes": "2026-03",
+      "anterior": 325,
+      "atual": 395,
+      "consumo": 70,
+      "cobrado": "328.10"
+    }
+  },
+  {
+    "arquivo": "treino/G012.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 201,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL\n\nSIMULACAO\n\nMES\n\n2026-03\n\nANTERIOR\n\n325\n\nATUAL\n\n395\n\nCONSUMO\n\n70\n\nCOBRADO\n\n328,10\n",
+    "proposta": {
+      "mes": "2026-03",
+      "anterior": 325,
+      "atual": 395,
+      "consumo": 70,
+      "cobrado": "328.10"
+    }
+  },
+  {
+    "arquivo": "treino/G013.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 334,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-03\nCONSUMO 0\nCOBRADO 8,00\nANTERIOR 342\nATUAL 342\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-03",
+      "anterior": 342,
+      "atual": 342,
+      "consumo": 0,
+      "cobrado": "8.00"
+    }
+  },
+  {
+    "arquivo": "treino/G013.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 336,
+    "acertos": 5,
+    "bruto": "GAS LAB\n\n/\n\nG013\n\nFATURA RESIDENCIAL\n\nSIMULACAO\n\n|\n\nMES\n\n2026-03\n\nCONSUMO\n\n0\n\nCOBRADO\n\n8,00\n\nANTERIOR\n\n342\n\nATUAL\n\n342\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-03",
+      "anterior": 342,
+      "atual": 342,
+      "consumo": 0,
+      "cobrado": "8.00"
+    }
+  },
+  {
+    "arquivo": "treino/G014.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 354,
+    "acertos": 5,
+    "bruto": "GASLAB / G014\n\nFATURA RESIDENCIAL | SIMULACAO\nMES 2026-03\nCONSUMO 1\nCOBRADO 11,01\nANTERIOR 359\nATUAL 360\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-03",
+      "anterior": 359,
+      "atual": 360,
+      "consumo": 1,
+      "cobrado": "11.01"
+    }
+  },
+  {
+    "arquivo": "treino/G014.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 379,
+    "acertos": 3,
+    "bruto": "GAS LAB\n\n/\n\nGO14\n\nFATURA RESIDENCIAL\n\n|\n\nSIMULACAO\n\nMES\n\n2026-03\n\nCONSUMO\n\n1\n\nCOBRADO\n\n11,01\n\n359\n\nANTERIOR\n\n360\n\nATUAL\n\nLeituras e consumo em m3 / Cobrado em reals\n",
+    "proposta": {
+      "mes": "2026-03",
+      "anterior": 360,
+      "consumo": 1,
+      "cobrado": "11.01"
+    }
+  },
+  {
+    "arquivo": "treino/G015.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 146,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL SIMULACAO\nMES 2026-03\nCONSUMO 9\nCOBRADO 34,98\nANTERIOR 376\nATUAL 385\n",
+    "proposta": {
+      "mes": "2026-03",
+      "anterior": 376,
+      "atual": 385,
+      "consumo": 9,
+      "cobrado": "34.98"
+    }
+  },
+  {
+    "arquivo": "treino/G015.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 167,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL\n\nSIMULACAO\n\nMES\n\n2026-03\n\nCONSUMO\n\n9\n\nCOBRADO\n\n34,98\n\nANTERIOR\n\n376\n\nATUAL\n\n385\n",
+    "proposta": {
+      "mes": "2026-03",
+      "anterior": 376,
+      "atual": 385,
+      "consumo": 9,
+      "cobrado": "34.98"
+    }
+  },
+  {
+    "arquivo": "treino/G016.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 365,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-04\nCONSUMO 10\nCOBRADO 38,00\nANTERIOR 393\nATUAL 403\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-04",
+      "anterior": 393,
+      "atual": 403,
+      "consumo": 10,
+      "cobrado": "38.00"
+    }
+  },
+  {
+    "arquivo": "treino/G016.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 340,
+    "acertos": 4,
+    "bruto": "GAS LAB\n\n/\n\nG016\n\nFATURA RESIDENCIAL\n\nSIMULACAO\n\n|\n\nMES\n\n2026-04\n\nCONSUMO\n\n10\n\nCOBRADO\n\nANTERIOR\n\n393\n\nATUAL\n\n403\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-04",
+      "anterior": 393,
+      "atual": 403,
+      "consumo": 10
+    }
+  },
+  {
+    "arquivo": "treino/G017.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 353,
+    "acertos": 5,
+    "bruto": "GAS LAB / GOl1/\n\nFATURA RESIDENCIAL | SIMULACAO\nMES 2026-04\nCONSUMO 11\nCOBRADO 43,00\nANTERIOR 410\n\nATUAL 421\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-04",
+      "anterior": 410,
+      "atual": 421,
+      "consumo": 11,
+      "cobrado": "43.00"
+    }
+  },
+  {
+    "arquivo": "treino/G017.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 366,
+    "acertos": 3,
+    "bruto": "GAS LAB\n\n/\n\nGO17\n\nFATURA RESIDENCIAL\n\n|\n\nSIMULACAO\n\nMES\n\n2026-04\n\nCONSUMO\n\n11\n\nCOBRADO\n\n43,00\n\n410\n\nANTERIOR\n\n421\n\nATUAL\n\nLeituras e consumo em m3 / Cobrado em reals\n",
+    "proposta": {
+      "mes": "2026-04",
+      "anterior": 421,
+      "consumo": 11,
+      "cobrado": "43.00"
+    }
+  },
+  {
+    "arquivo": "treino/G018.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 159,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL SIMULACAO\nMES 2026-04\nCONSUMO 19\nCOBRADO 73,99\nANTERIOR 427\nATUAL 446\n",
+    "proposta": {
+      "mes": "2026-04",
+      "anterior": 427,
+      "atual": 446,
+      "consumo": 19,
+      "cobrado": "73.99"
+    }
+  },
+  {
+    "arquivo": "treino/G018.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 168,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL\n\nSIMULACAO\n\nMES\n\n2026-04\n\nCONSUMO\n\n19\n\nCOBRADO\n\n73,99\n\nANTERIOR\n\n427\n\nATUAL\n\n446\n",
+    "proposta": {
+      "mes": "2026-04",
+      "anterior": 427,
+      "atual": 446,
+      "consumo": 19,
+      "cobrado": "73.99"
+    }
+  },
+  {
+    "arquivo": "treino/G019.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 335,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-04\nCONSUMO 20\nCOBRADO 78,02\nANTERIOR 444\nATUAL 464\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-04",
+      "anterior": 444,
+      "atual": 464,
+      "consumo": 20,
+      "cobrado": "78.02"
+    }
+  },
+  {
+    "arquivo": "treino/G019.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 371,
+    "acertos": 4,
+    "bruto": "GAS LAB\n\n/\n\nG019\n\nFATURA RESIDENCIAL\n\nSIMULACAO\n\n|\n\nMES\n\n2026-04\n\nCONSUMO\n\n20\n\nCOBRADO\n\nANTERIOR\n\n444\n\nATUAL\n\n464\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-04",
+      "anterior": 444,
+      "atual": 464,
+      "consumo": 20
+    }
+  },
+  {
+    "arquivo": "treino/G020.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 332,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-04\nCONSUMO 21\nCOBRADO 83,00\nANTERIOR 461\n\nATUAL 482\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-04",
+      "anterior": 461,
+      "atual": 482,
+      "consumo": 21,
+      "cobrado": "83.00"
+    }
+  },
+  {
+    "arquivo": "treino/G020.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 380,
+    "acertos": 3,
+    "bruto": "GAS LAB\n\n/\n\nG020\n\nFATURA RESIDENCIAL\n\n|\n\nSIMULACAO\n\nMES\n\n2026-04\n\nCONSUMO\n\n21\n\nCOBRADO\n\n83,00\n\n461\n\nANTERIOR\n\n482\n\nATUAL\n\nLeituras e consumo em m3 / Cobrado em reals\n",
+    "proposta": {
+      "mes": "2026-04",
+      "anterior": 482,
+      "consumo": 21,
+      "cobrado": "83.00"
+    }
+  },
+  {
+    "arquivo": "treino/G021.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 158,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL SIMULACAO\nMES 2026-05\nCONSUMO 25\nCOBRADO 106,00\nANTERIOR 478\nATUAL 503\n",
+    "proposta": {
+      "mes": "2026-05",
+      "anterior": 478,
+      "atual": 503,
+      "consumo": 25,
+      "cobrado": "106.00"
+    }
+  },
+  {
+    "arquivo": "treino/G021.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 158,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL\n\nSIMULACAO\n\nMES\n\n2026-05\n\nCONSUMO\n\n25\n\nCOBRADO\n\n106,00\n\nANTERIOR\n\n478\n\nATUAL\n\n503\n",
+    "proposta": {
+      "mes": "2026-05",
+      "anterior": 478,
+      "atual": 503,
+      "consumo": 25,
+      "cobrado": "106.00"
+    }
+  },
+  {
+    "arquivo": "treino/G022.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 338,
+    "acertos": 5,
+    "bruto": "GAS LAB / GQ22\n\nFATURA RESIDENCIAL | SIMULACAO\nMES 2026-05\nCONSUMO 30\nCOBRADO 127,50\nANTERIOR 495\nATUAL 525\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-05",
+      "anterior": 495,
+      "atual": 525,
+      "consumo": 30,
+      "cobrado": "127.50"
+    }
+  },
+  {
+    "arquivo": "treino/G022.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 360,
+    "acertos": 5,
+    "bruto": "GAS LAB\n\n/\n\nG022\n\nFATURA RESIDENCIAL\n\nSIMULACAO\n\n|\n\nMES\n\n2026-05\n\nCONSUMO\n\n30\n\nCOBRADO\n\n127,50\n\nANTERIOR\n\n495\n\nATUAL\n\n525\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-05",
+      "anterior": 495,
+      "atual": 525,
+      "consumo": 30,
+      "cobrado": "127.50"
+    }
+  },
+  {
+    "arquivo": "treino/G023.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 351,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-05\nCONSUMO 44\nCOBRADO 198,00\nANTERIOR 512\n\nATUAL 556\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-05",
+      "anterior": 512,
+      "atual": 556,
+      "consumo": 44,
+      "cobrado": "198.00"
+    }
+  },
+  {
+    "arquivo": "treino/G023.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 393,
+    "acertos": 3,
+    "bruto": "GAS LAB\n\n/\n\nG023\n\nFATURA RESIDENCIAL\n\n|\n\nSIMULACAO\n\nMES\n\n2026-05\n\nCONSUMO\n\n44\n\nCOBRADO\n\n198,00\n\n512\n\nANTERIOR\n\n556\n\nATUAL\n\nLeituras e consumo em m3 / Cobrado em reals\n",
+    "proposta": {
+      "mes": "2026-05",
+      "anterior": 556,
+      "consumo": 44,
+      "cobrado": "198.00"
+    }
+  },
+  {
+    "arquivo": "treino/G024.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 152,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL SIMULACAO\nMES 2026-05\nCONSUMO 70\nCOBRADO 328,10\nANTERIOR 529\nATUAL 599\n",
+    "proposta": {
+      "mes": "2026-05",
+      "anterior": 529,
+      "atual": 599,
+      "consumo": 70,
+      "cobrado": "328.10"
+    }
+  },
+  {
+    "arquivo": "treino/G024.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 156,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL\n\nSIMULACAO\n\nMES\n\n2026-05\n\nCONSUMO\n\n70\n\nCOBRADO\n\n328,10\n\nANTERIOR\n\n529\n\nATUAL\n\n599\n",
+    "proposta": {
+      "mes": "2026-05",
+      "anterior": 529,
+      "atual": 599,
+      "consumo": 70,
+      "cobrado": "328.10"
+    }
+  },
+  {
+    "arquivo": "treino/G025.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 308,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-05\nANTERIOR 546\nATUAL 546\nCONSUMO 0\n\nCOBRADO 8,00\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-05",
+      "anterior": 546,
+      "atual": 546,
+      "consumo": 0,
+      "cobrado": "8.00"
+    }
+  },
+  {
+    "arquivo": "treino/G025.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 354,
+    "acertos": 5,
+    "bruto": "GAS LAB\n\n/\n\nG025\n\nFATURA RESIDENCIAL\n\nSIMULACAO\n\n|\n\nMES\n\n2026-05\n\nANTERIOR\n\n546\n\nATUAL\n\n546\n\nCONSUMO\n\n0\n\nCOBRADO\n\n8,00\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-05",
+      "anterior": 546,
+      "atual": 546,
+      "consumo": 0,
+      "cobrado": "8.00"
+    }
+  },
+  {
+    "arquivo": "treino/G026.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 339,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-06\nANTERIOR 563\nATUAL 564\nCONSUMO 1\nCOBRADO 11,01\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-06",
+      "anterior": 563,
+      "atual": 564,
+      "consumo": 1,
+      "cobrado": "11.01"
+    }
+  },
+  {
+    "arquivo": "treino/G026.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 395,
+    "acertos": 3,
+    "bruto": "GAS LAB\n\n/\n\nG026\n\nFATURA RESIDENCIAL\n\n|\n\nSIMULACAO\n\nMES\n\n2026-06\n\nANTERIOR\n\n563\n\nATUAL\n\n564\n\nCONSUMO\n\n11,01\n\nCOBRADO\n\nLeituras e consumo em m3 / Cobrado em reals\n",
+    "proposta": {
+      "mes": "2026-06",
+      "anterior": 563,
+      "atual": 564
+    }
+  },
+  {
+    "arquivo": "treino/G027.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 165,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL SIMULACAO\nMES 2026-06\nANTERIOR 580\nATUAL 589\nCONSUMO 9\nCOBRADO 34,98\n",
+    "proposta": {
+      "mes": "2026-06",
+      "anterior": 580,
+      "atual": 589,
+      "consumo": 9,
+      "cobrado": "34.98"
+    }
+  },
+  {
+    "arquivo": "treino/G027.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 154,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL\n\nSIMULACAO\n\nMES\n\n2026-06\n\nANTERIOR\n\n580\n\nATUAL\n\n589\n\nCONSUMO\n\n9\n\nCOBRADO\n\n34,98\n",
+    "proposta": {
+      "mes": "2026-06",
+      "anterior": 580,
+      "atual": 589,
+      "consumo": 9,
+      "cobrado": "34.98"
+    }
+  },
+  {
+    "arquivo": "treino/G028.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 327,
+    "acertos": 4,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-06\nANTERIOR 597\nATUAL 607\nCONSUMO 10\nCOBRADO 38 , 00\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-06",
+      "anterior": 597,
+      "atual": 607,
+      "consumo": 10
+    }
+  },
+  {
+    "arquivo": "treino/G028.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 373,
+    "acertos": 4,
+    "bruto": "GAS LAB\n\n/\n\nG028\n\nFATURA RESIDENCIAL\n\nSIMULACAO\n\n|\n\nMES\n\n2026-06\n\nANTERIOR\n\n597\n\nATUAL\n\n607\n\nCONSUMO\n\n10\n\nCOBRADO\n\n38 , 00\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-06",
+      "anterior": 597,
+      "atual": 607,
+      "consumo": 10
+    }
+  },
+  {
+    "arquivo": "treino/G029.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 403,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-06\nANTERIOR 614\nATUAL 625\nCONSUMO 11\nCOBRADO 43,00\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-06",
+      "anterior": 614,
+      "atual": 625,
+      "consumo": 11,
+      "cobrado": "43.00"
+    }
+  },
+  {
+    "arquivo": "treino/G029.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 421,
+    "acertos": 3,
+    "bruto": "GAS LAB\n\n/\n\nG029\n\nFATURA RESIDENCIAL\n\n|\n\nSIMULACAO\n\nMES\n\n2026-06\n\nANTERIOR\n\n614\n\nATUAL\n\n625\n\n11\n\nCONSUMO\n\n43 ,00\n\nCOBRADO\n\nLeituras e consumo em m3 / Cobrado em reals\n",
+    "proposta": {
+      "mes": "2026-06",
+      "anterior": 614,
+      "atual": 625
+    }
+  },
+  {
+    "arquivo": "treino/G030.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 160,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL SIMULACAO\nMES 2026-06\nANTERIOR 631\nATUAL 650\nCONSUMO 19\nCOBRADO 73,99\n",
+    "proposta": {
+      "mes": "2026-06",
+      "anterior": 631,
+      "atual": 650,
+      "consumo": 19,
+      "cobrado": "73.99"
+    }
+  },
+  {
+    "arquivo": "treino/G030.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 159,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL\n\nSIMULACAO\n\nMES\n\n2026-06\n\nANTERIOR\n\n631\n\nATUAL\n\n650\n\nCONSUMO\n\n19\n\nCOBRADO\n\n73,99\n",
+    "proposta": {
+      "mes": "2026-06",
+      "anterior": 631,
+      "atual": 650,
+      "consumo": 19,
+      "cobrado": "73.99"
+    }
+  },
+  {
+    "arquivo": "treino/G031.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 331,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-07\nANTERIOR 648\nATUAL 668\nCONSUMO 20\nCOBRADO 78,02\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-07",
+      "anterior": 648,
+      "atual": 668,
+      "consumo": 20,
+      "cobrado": "78.02"
+    }
+  },
+  {
+    "arquivo": "treino/G031.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 340,
+    "acertos": 5,
+    "bruto": "GAS LAB\n\n/\n\nG031\n\nFATURA RESIDENCIAL\n\nSIMULACAO\n\n|\n\nMES\n\n2026-07\n\nANTERIOR\n\n648\n\nATUAL\n\n668\n\nCONSUMO\n\n20\n\nCOBRADO\n\n78,02\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-07",
+      "anterior": 648,
+      "atual": 668,
+      "consumo": 20,
+      "cobrado": "78.02"
+    }
+  },
+  {
+    "arquivo": "treino/G032.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 326,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-07\nANTERIOR 665\nATUAL 686\nCONSUMO 21\nCOBRADO 83,00\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-07",
+      "anterior": 665,
+      "atual": 686,
+      "consumo": 21,
+      "cobrado": "83.00"
+    }
+  },
+  {
+    "arquivo": "treino/G032.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 393,
+    "acertos": 3,
+    "bruto": "GAS LAB\n\n/\n\nG032\n\nFATURA RESIDENCIAL\n\n|\n\nSIMULACAO\n\nMES\n\n2026-07\n\nANTERIOR\n\n665\n\nATUAL\n\n686\n\n21\n\nCONSUMO\n\n83 ,00\n\nCOBRADO\n\nLeituras e consumo em m3 / Cobrado em reals\n",
+    "proposta": {
+      "mes": "2026-07",
+      "anterior": 665,
+      "atual": 686
+    }
+  },
+  {
+    "arquivo": "treino/G033.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 178,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL SIMULACAO\nMES 2026-07\nANTERIOR 682\nATUAL 707\nCONSUMO 25\nCOBRADO 106,00\n",
+    "proposta": {
+      "mes": "2026-07",
+      "anterior": 682,
+      "atual": 707,
+      "consumo": 25,
+      "cobrado": "106.00"
+    }
+  },
+  {
+    "arquivo": "treino/G033.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 160,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL\n\nSIMULACAO\n\nMES\n\n2026-07\n\nANTERIOR\n\n682\n\nATUAL\n\n707\n\nCONSUMO\n\n25\n\nCOBRADO\n\n106,00\n",
+    "proposta": {
+      "mes": "2026-07",
+      "anterior": 682,
+      "atual": 707,
+      "consumo": 25,
+      "cobrado": "106.00"
+    }
+  },
+  {
+    "arquivo": "treino/G034.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 404,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-07\nANTERIOR 699\nATUAL 729\nCONSUMO 30\nCOBRADO 127,50\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-07",
+      "anterior": 699,
+      "atual": 729,
+      "consumo": 30,
+      "cobrado": "127.50"
+    }
+  },
+  {
+    "arquivo": "treino/G034.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 572,
+    "acertos": 5,
+    "bruto": "GAS LAB\n\n/\n\nG034\n\nFATURA RESIDENCIAL\n\nSIMULACAO\n\n|\n\nMES\n\n2026-07\n\nANTERIOR\n\n699\n\nATUAL\n\n729\n\nCONSUMO\n\n30\n\nCOBRADO\n\n127,50\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-07",
+      "anterior": 699,
+      "atual": 729,
+      "consumo": 30,
+      "cobrado": "127.50"
+    }
+  },
+  {
+    "arquivo": "treino/G035.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 351,
+    "acertos": 4,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-07\nANTERIOR 716\nATUAL 760\nCONSUMO 44\nCOBRADO 198 , 00\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-07",
+      "anterior": 716,
+      "atual": 760,
+      "consumo": 44
+    }
+  },
+  {
+    "arquivo": "treino/G035.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 426,
+    "acertos": 3,
+    "bruto": "GAS LAB\n\n/\n\nGO35\n\nFATURA RESIDENCIAL\n\n|\n\nSIMULACAO\n\nMES\n\n2026-07\n\nANTERIOR\n\n716\n\nATUAL\n\n760\n\n44\n\nCONSUMO\n\n198,00\n\nCOBRADO\n\nLeituras e consumo em m3 / Cobrado em reals\n",
+    "proposta": {
+      "mes": "2026-07",
+      "anterior": 716,
+      "atual": 760
+    }
+  },
+  {
+    "arquivo": "treino/G036.png",
+    "grupo": "treino",
+    "modo": 6,
+    "ms": 165,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL SIMULACAO\nMES 2026-08\nANTERIOR 733\nATUAL 803\nCONSUMO 70\nCOBRADO 328,10\n",
+    "proposta": {
+      "mes": "2026-08",
+      "anterior": 733,
+      "atual": 803,
+      "consumo": 70,
+      "cobrado": "328.10"
+    }
+  },
+  {
+    "arquivo": "treino/G036.png",
+    "grupo": "treino",
+    "modo": 11,
+    "ms": 162,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL\n\nSIMULACAO\n\nMES\n\n2026-08\n\nANTERIOR\n\n733\n\nATUAL\n\n803\n\nCONSUMO\n\n70\n\nCOBRADO\n\n328,10\n",
+    "proposta": {
+      "mes": "2026-08",
+      "anterior": 733,
+      "atual": 803,
+      "consumo": 70,
+      "cobrado": "328.10"
+    }
+  },
+  {
+    "arquivo": "validacao/G037.png",
+    "grupo": "validacao",
+    "modo": 6,
+    "ms": 321,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-08\nCONSUMO 0\nCOBRADO 8,00\nANTERIOR 750\nATUAL 750\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-08",
+      "anterior": 750,
+      "atual": 750,
+      "consumo": 0,
+      "cobrado": "8.00"
+    }
+  },
+  {
+    "arquivo": "validacao/G037.png",
+    "grupo": "validacao",
+    "modo": 11,
+    "ms": 342,
+    "acertos": 5,
+    "bruto": "GAS LAB\n\n/\n\nG037\n\nFATURA RESIDENCIAL\n\nSIMULACAO\n\n|\n\nMES\n\n2026-08\n\nCONSUMO\n\n0\n\nCOBRADO\n\n8,00\n\nANTERIOR\n\n750\n\nATUAL\n\n750\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-08",
+      "anterior": 750,
+      "atual": 750,
+      "consumo": 0,
+      "cobrado": "8.00"
+    }
+  },
+  {
+    "arquivo": "validacao/G038.png",
+    "grupo": "validacao",
+    "modo": 6,
+    "ms": 338,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-08\nCONSUMO 1\nCOBRADO 11,01\nANTERIOR 767\n\nATUAL 768\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-08",
+      "anterior": 767,
+      "atual": 768,
+      "consumo": 1,
+      "cobrado": "11.01"
+    }
+  },
+  {
+    "arquivo": "validacao/G038.png",
+    "grupo": "validacao",
+    "modo": 11,
+    "ms": 371,
+    "acertos": 3,
+    "bruto": "GAS LAB\n\n/\n\nG038\n\nFATURA RESIDENCIAL\n\n|\n\nSIMULACAO\n\nMES\n\n2026-08\n\nCONSUMO\n\n1\n\nCOBRADO\n\n11,01\n\n767\n\nANTERIOR\n\n768\n\nATUAL\n\nLeituras e consumo em m3 / Cobrado em reals\n",
+    "proposta": {
+      "mes": "2026-08",
+      "anterior": 768,
+      "consumo": 1,
+      "cobrado": "11.01"
+    }
+  },
+  {
+    "arquivo": "validacao/G039.png",
+    "grupo": "validacao",
+    "modo": 6,
+    "ms": 166,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL SIMULACAO\nMES 2026-08\nCONSUMO 9\nCOBRADO 34,98\nANTERIOR 784\nATUAL 793\n",
+    "proposta": {
+      "mes": "2026-08",
+      "anterior": 784,
+      "atual": 793,
+      "consumo": 9,
+      "cobrado": "34.98"
+    }
+  },
+  {
+    "arquivo": "validacao/G039.png",
+    "grupo": "validacao",
+    "modo": 11,
+    "ms": 163,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL\n\nSIMULACAO\n\nMES\n\n2026-08\n\nCONSUMO\n\n9\n\nCOBRADO\n\n34,98\n\nANTERIOR\n\n784\n\nATUAL\n\n793\n",
+    "proposta": {
+      "mes": "2026-08",
+      "anterior": 784,
+      "atual": 793,
+      "consumo": 9,
+      "cobrado": "34.98"
+    }
+  },
+  {
+    "arquivo": "validacao/G040.png",
+    "grupo": "validacao",
+    "modo": 6,
+    "ms": 327,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-08\nCONSUMO 10\nCOBRADO 38,00\nANTERIOR 801\nATUAL 811\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-08",
+      "anterior": 801,
+      "atual": 811,
+      "consumo": 10,
+      "cobrado": "38.00"
+    }
+  },
+  {
+    "arquivo": "validacao/G040.png",
+    "grupo": "validacao",
+    "modo": 11,
+    "ms": 335,
+    "acertos": 4,
+    "bruto": "GAS LAB\n\n/\n\nG040\n\nFATURA RESIDENCIAL\n\nSIMULACAO\n\n|\n\nMES\n\n2026-08\n\nCONSUMO\n\n10\n\nCOBRADO\n\nANTERIOR\n\n801\n\nATUAL\n\n811\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-08",
+      "anterior": 801,
+      "atual": 811,
+      "consumo": 10
+    }
+  },
+  {
+    "arquivo": "validacao/G041.png",
+    "grupo": "validacao",
+    "modo": 6,
+    "ms": 327,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-09\nCONSUMO 11\nCOBRADO 43,00\nANTERIOR 818\n\nATUAL 829\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-09",
+      "anterior": 818,
+      "atual": 829,
+      "consumo": 11,
+      "cobrado": "43.00"
+    }
+  },
+  {
+    "arquivo": "validacao/G041.png",
+    "grupo": "validacao",
+    "modo": 11,
+    "ms": 366,
+    "acertos": 3,
+    "bruto": "GAS LAB\n\n/\n\nGO41\n\nFATURA RESIDENCIAL\n\n|\n\nSIMULACAO\n\nMES\n\n2026-09\n\nCONSUMO\n\n11\n\nCOBRADO\n\n43,00\n\n818\n\nANTERIOR\n\n829\n\nATUAL\n\nLeituras e consumo em m3 / Cobrado em reals\n",
+    "proposta": {
+      "mes": "2026-09",
+      "anterior": 829,
+      "consumo": 11,
+      "cobrado": "43.00"
+    }
+  },
+  {
+    "arquivo": "validacao/G042.png",
+    "grupo": "validacao",
+    "modo": 6,
+    "ms": 150,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL SIMULACAO\nMES 2026-09\nCONSUMO 19\nCOBRADO 73,99\nANTERIOR 835\nATUAL 854\n",
+    "proposta": {
+      "mes": "2026-09",
+      "anterior": 835,
+      "atual": 854,
+      "consumo": 19,
+      "cobrado": "73.99"
+    }
+  },
+  {
+    "arquivo": "validacao/G042.png",
+    "grupo": "validacao",
+    "modo": 11,
+    "ms": 150,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL\n\nSIMULACAO\n\nMES\n\n2026-09\n\nCONSUMO\n\n19\n\nCOBRADO\n\n73,99\n\nANTERIOR\n\n835\n\nATUAL\n\n854\n",
+    "proposta": {
+      "mes": "2026-09",
+      "anterior": 835,
+      "atual": 854,
+      "consumo": 19,
+      "cobrado": "73.99"
+    }
+  },
+  {
+    "arquivo": "validacao/G043.png",
+    "grupo": "validacao",
+    "modo": 6,
+    "ms": 312,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-09\nCONSUMO 20\nCOBRADO 78,02\nANTERIOR 852\nATUAL 872\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-09",
+      "anterior": 852,
+      "atual": 872,
+      "consumo": 20,
+      "cobrado": "78.02"
+    }
+  },
+  {
+    "arquivo": "validacao/G043.png",
+    "grupo": "validacao",
+    "modo": 11,
+    "ms": 429,
+    "acertos": 4,
+    "bruto": "GAS LAB\n\n/\n\nG043\n\nFATURA RESIDENCIAL\n\nSIMULACAO\n\n|\n\nMES\n\n2026-09\n\nCONSUMO\n\n20\n\nCOBRADO\n\nANTERIOR\n\n852\n\nATUAL\n\n872\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-09",
+      "anterior": 852,
+      "atual": 872,
+      "consumo": 20
+    }
+  },
+  {
+    "arquivo": "validacao/G044.png",
+    "grupo": "validacao",
+    "modo": 6,
+    "ms": 360,
+    "acertos": 5,
+    "bruto": "GASLAB / G044\n\nFATURA RESIDENCIAL | SIMULACAO\nMES 2026-09\nCONSUMO 21\nCOBRADO 83,00\nANTERIOR 869\nATUAL 890\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-09",
+      "anterior": 869,
+      "atual": 890,
+      "consumo": 21,
+      "cobrado": "83.00"
+    }
+  },
+  {
+    "arquivo": "validacao/G044.png",
+    "grupo": "validacao",
+    "modo": 11,
+    "ms": 393,
+    "acertos": 3,
+    "bruto": "GAS LAB\n\n/\n\nG044\n\nFATURA RESIDENCIAL\n\n|\n\nSIMULACAO\n\nMES\n\n2026-09\n\nCONSUMO\n\n21\n\nCOBRADO\n\n83,00\n\n869\n\nANTERIOR\n\n890\n\nATUAL\n\nLeituras e consumo em m3 / Cobrado em reals\n",
+    "proposta": {
+      "mes": "2026-09",
+      "anterior": 890,
+      "consumo": 21,
+      "cobrado": "83.00"
+    }
+  },
+  {
+    "arquivo": "validacao/G045.png",
+    "grupo": "validacao",
+    "modo": 6,
+    "ms": 175,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL SIMULACAO\nMES 2026-09\nCONSUMO 25\nCOBRADO 106,00\nANTERIOR 886\nATUAL 911\n",
+    "proposta": {
+      "mes": "2026-09",
+      "anterior": 886,
+      "atual": 911,
+      "consumo": 25,
+      "cobrado": "106.00"
+    }
+  },
+  {
+    "arquivo": "validacao/G045.png",
+    "grupo": "validacao",
+    "modo": 11,
+    "ms": 152,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL\n\nSIMULACAO\n\nMES\n\n2026-09\n\nCONSUMO\n\n25\n\nCOBRADO\n\n106,00\n\nANTERIOR\n\n886\n\nATUAL\n\n911\n",
+    "proposta": {
+      "mes": "2026-09",
+      "anterior": 886,
+      "atual": 911,
+      "consumo": 25,
+      "cobrado": "106.00"
+    }
+  },
+  {
+    "arquivo": "validacao/G046.png",
+    "grupo": "validacao",
+    "modo": 6,
+    "ms": 304,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-10\nCONSUMO 30\nCOBRADO 127,50\nANTERIOR 903\nATUAL 933\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-10",
+      "anterior": 903,
+      "atual": 933,
+      "consumo": 30,
+      "cobrado": "127.50"
+    }
+  },
+  {
+    "arquivo": "validacao/G046.png",
+    "grupo": "validacao",
+    "modo": 11,
+    "ms": 357,
+    "acertos": 5,
+    "bruto": "GAS LAB\n\n/\n\nG046\n\nFATURA RESIDENCIAL\n\nSIMULACAO\n\n|\n\nMES\n\n2026-10\n\nCONSUMO\n\n30\n\nCOBRADO\n\n127,50\n\nANTERIOR\n\n903\n\nATUAL\n\n933\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-10",
+      "anterior": 903,
+      "atual": 933,
+      "consumo": 30,
+      "cobrado": "127.50"
+    }
+  },
+  {
+    "arquivo": "validacao/G047.png",
+    "grupo": "validacao",
+    "modo": 6,
+    "ms": 381,
+    "acertos": 5,
+    "bruto": "GAS LAB / G04/\n\nFATURA RESIDENCIAL | SIMULACAO\nMES 2026-10\nCONSUMO 44\nCOBRADO 198,00\nANTERIOR 920\n\nATUAL 964\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-10",
+      "anterior": 920,
+      "atual": 964,
+      "consumo": 44,
+      "cobrado": "198.00"
+    }
+  },
+  {
+    "arquivo": "validacao/G047.png",
+    "grupo": "validacao",
+    "modo": 11,
+    "ms": 372,
+    "acertos": 3,
+    "bruto": "GAS LAB\n\n/\n\nG047\n\nFATURA RESIDENCIAL\n\n|\n\nSIMULACAO\n\nMES\n\n2026-10\n\nCONSUMO\n\n44\n\nCOBRADO\n\n198,00\n\n920\n\nANTERIOR\n\n964\n\nATUAL\n\nLeituras e consumo em m3 / Cobrado em reals\n",
+    "proposta": {
+      "mes": "2026-10",
+      "anterior": 964,
+      "consumo": 44,
+      "cobrado": "198.00"
+    }
+  },
+  {
+    "arquivo": "validacao/G048.png",
+    "grupo": "validacao",
+    "modo": 6,
+    "ms": 150,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL SIMULACAO\nMES 2026-10\nCONSUMO 70\nCOBRADO 328,10\nANTERIOR 937\nATUAL 1007\n",
+    "proposta": {
+      "mes": "2026-10",
+      "anterior": 937,
+      "atual": 1007,
+      "consumo": 70,
+      "cobrado": "328.10"
+    }
+  },
+  {
+    "arquivo": "validacao/G048.png",
+    "grupo": "validacao",
+    "modo": 11,
+    "ms": 151,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL\n\nSIMULACAO\n\nMES\n\n2026-10\n\nCONSUMO\n\n70\n\nCOBRADO\n\n328,10\n\nANTERIOR\n\n937\n\nATUAL\n\n1007\n",
+    "proposta": {
+      "mes": "2026-10",
+      "anterior": 937,
+      "atual": 1007,
+      "consumo": 70,
+      "cobrado": "328.10"
+    }
+  },
+  {
+    "arquivo": "teste/G049.png",
+    "grupo": "teste",
+    "modo": 6,
+    "ms": 309,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\n\nMES 2026-10\nANTERIOR 954\nATUAL 954\nCONSUMO 0\nCOBRADO 8,00\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-10",
+      "anterior": 954,
+      "atual": 954,
+      "consumo": 0,
+      "cobrado": "8.00"
+    }
+  },
+  {
+    "arquivo": "teste/G049.png",
+    "grupo": "teste",
+    "modo": 11,
+    "ms": 352,
+    "acertos": 5,
+    "bruto": "GAS LAB\n\n/\n\nG049\n\nFATURA RESIDENCIAL\n\nSIMULACAO\n\n|\n\nMES\n\n2026-10\n\nANTERIOR\n\n954\n\nATUAL\n\n954\n\nCONSUMO\n\n0\n\nCOBRADO\n\n8,00\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-10",
+      "anterior": 954,
+      "atual": 954,
+      "consumo": 0,
+      "cobrado": "8.00"
+    }
+  },
+  {
+    "arquivo": "teste/G050.png",
+    "grupo": "teste",
+    "modo": 6,
+    "ms": 396,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-10\nANTERIOR 971\nATUAL 972\nCONSUMO 1\nCOBRADO 11,01\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-10",
+      "anterior": 971,
+      "atual": 972,
+      "consumo": 1,
+      "cobrado": "11.01"
+    }
+  },
+  {
+    "arquivo": "teste/G050.png",
+    "grupo": "teste",
+    "modo": 11,
+    "ms": 374,
+    "acertos": 2,
+    "bruto": "GAS LAB\n\n/\n\nG050\n\nFATURA RESIDENCIAL\n\n|\n\nSIMULACAO\n\nMES\n\n2026-10\n\nANTERIOR\n\n971\n\n972\n\nATUAL\n\nCONSUMO\n\n11,01\n\nCOBRADO\n\nLeituras e consumo em m3 / Cobrado em reals\n",
+    "proposta": {
+      "mes": "2026-10",
+      "anterior": 971
+    }
+  },
+  {
+    "arquivo": "teste/G051.png",
+    "grupo": "teste",
+    "modo": 6,
+    "ms": 159,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL SIMULACAO\n\nMES 2026-11\nANTERIOR 988\nATUAL 997\nCONSUMO 9\nCOBRADO 34,98\n",
+    "proposta": {
+      "mes": "2026-11",
+      "anterior": 988,
+      "atual": 997,
+      "consumo": 9,
+      "cobrado": "34.98"
+    }
+  },
+  {
+    "arquivo": "teste/G051.png",
+    "grupo": "teste",
+    "modo": 11,
+    "ms": 150,
+    "acertos": 4,
+    "bruto": "FATURA RESIDENCIAL\n\nSIMULACAO\n\nMES\n\n2026-11\n\nANTERIOR\n\n988\n\nATUAL\n\n997\n\nCONSUMO\n\nCOBRADO\n\n34,98\n",
+    "proposta": {
+      "mes": "2026-11",
+      "anterior": 988,
+      "atual": 997,
+      "cobrado": "34.98"
+    }
+  },
+  {
+    "arquivo": "teste/G052.png",
+    "grupo": "teste",
+    "modo": 6,
+    "ms": 307,
+    "acertos": 4,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\n\nMES 2026-11\nANTERIOR 1005\nATUAL 1015\nCONSUMO 10\nCOBRADO 38 , 00\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-11",
+      "anterior": 1005,
+      "atual": 1015,
+      "consumo": 10
+    }
+  },
+  {
+    "arquivo": "teste/G052.png",
+    "grupo": "teste",
+    "modo": 11,
+    "ms": 355,
+    "acertos": 4,
+    "bruto": "GAS LAB\n\n/\n\nG052\n\nFATURA RESIDENCIAL\n\nSIMULACAO\n\n|\n\nMES\n\n2026-11\n\nANTERIOR\n\n1005\n\nATUAL\n\n1015\n\nCONSUMO\n\n10\n\nCOBRADO\n\n38 , 00\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-11",
+      "anterior": 1005,
+      "atual": 1015,
+      "consumo": 10
+    }
+  },
+  {
+    "arquivo": "teste/G053.png",
+    "grupo": "teste",
+    "modo": 6,
+    "ms": 371,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-11\nANTERIOR 1022\nATUAL 1033\nCONSUMO 11\nCOBRADO 43,00\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-11",
+      "anterior": 1022,
+      "atual": 1033,
+      "consumo": 11,
+      "cobrado": "43.00"
+    }
+  },
+  {
+    "arquivo": "teste/G053.png",
+    "grupo": "teste",
+    "modo": 11,
+    "ms": 416,
+    "acertos": 2,
+    "bruto": "GAS LAB\n\n/\n\nG053\n\nFATURA RESIDENCIAL\n\n|\n\nSIMULACAO\n\nMES\n\n2026-11\n\nANTERIOR\n\n1022\n\n1033\n\nATUAL\n\n11\n\nCONSUMO\n\n43 ,00\n\nCOBRADO\n\nLeituras e consumo em m3 / Cobrado em reals\n",
+    "proposta": {
+      "mes": "2026-11",
+      "anterior": 1022,
+      "atual": 11
+    }
+  },
+  {
+    "arquivo": "teste/G054.png",
+    "grupo": "teste",
+    "modo": 6,
+    "ms": 163,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL SIMULACAO\n\nMES 2026-11\nANTERIOR 1039\nATUAL 1058\nCONSUMO 19\nCOBRADO 73,99\n",
+    "proposta": {
+      "mes": "2026-11",
+      "anterior": 1039,
+      "atual": 1058,
+      "consumo": 19,
+      "cobrado": "73.99"
+    }
+  },
+  {
+    "arquivo": "teste/G054.png",
+    "grupo": "teste",
+    "modo": 11,
+    "ms": 157,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL\n\nSIMULACAO\n\nMES\n\n2026-11\n\nANTERIOR\n\n1039\n\nATUAL\n\n1058\n\nCONSUMO\n\n19\n\nCOBRADO\n\n73,99\n",
+    "proposta": {
+      "mes": "2026-11",
+      "anterior": 1039,
+      "atual": 1058,
+      "consumo": 19,
+      "cobrado": "73.99"
+    }
+  },
+  {
+    "arquivo": "teste/G055.png",
+    "grupo": "teste",
+    "modo": 6,
+    "ms": 299,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\n\nMES 2026-11\nANTERIOR 1056\nATUAL 1076\nCONSUMO 20\nCOBRADO 78,02\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-11",
+      "anterior": 1056,
+      "atual": 1076,
+      "consumo": 20,
+      "cobrado": "78.02"
+    }
+  },
+  {
+    "arquivo": "teste/G055.png",
+    "grupo": "teste",
+    "modo": 11,
+    "ms": 341,
+    "acertos": 5,
+    "bruto": "GAS LAB\n\n/\n\nG055\n\nFATURA RESIDENCIAL\n\nSIMULACAO\n\n|\n\nMES\n\n2026-11\n\nANTERIOR\n\n1056\n\nATUAL\n\n1076\n\nCONSUMO\n\n20\n\nCOBRADO\n\n78,02\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-11",
+      "anterior": 1056,
+      "atual": 1076,
+      "consumo": 20,
+      "cobrado": "78.02"
+    }
+  },
+  {
+    "arquivo": "teste/G056.png",
+    "grupo": "teste",
+    "modo": 6,
+    "ms": 333,
+    "acertos": 4,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-12\nANTERIOR 1073\nATUAL 1094\nCONSUMO 21\nCOBRADO 83 ,00\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-12",
+      "anterior": 1073,
+      "atual": 1094,
+      "consumo": 21
+    }
+  },
+  {
+    "arquivo": "teste/G056.png",
+    "grupo": "teste",
+    "modo": 11,
+    "ms": 361,
+    "acertos": 2,
+    "bruto": "GAS LAB\n\n/\n\nG056\n\nFATURA RESIDENCIAL\n\n|\n\nSIMULACAO\n\nMES\n\n2026-12\n\nANTERIOR\n\n1073\n\n1094\n\nATUAL\n\n21\n\nCONSUMO\n\n83 ,00\n\nCOBRADO\n\nLeituras e consumo em m3 / Cobrado em reals\n",
+    "proposta": {
+      "mes": "2026-12",
+      "anterior": 1073,
+      "atual": 21
+    }
+  },
+  {
+    "arquivo": "teste/G057.png",
+    "grupo": "teste",
+    "modo": 6,
+    "ms": 147,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL SIMULACAO\n\nMES 2026-12\nANTERIOR 1090\nATUAL 1115\nCONSUMO 25\nCOBRADO 106,00\n",
+    "proposta": {
+      "mes": "2026-12",
+      "anterior": 1090,
+      "atual": 1115,
+      "consumo": 25,
+      "cobrado": "106.00"
+    }
+  },
+  {
+    "arquivo": "teste/G057.png",
+    "grupo": "teste",
+    "modo": 11,
+    "ms": 164,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL\n\nSIMULACAO\n\nMES\n\n2026-12\n\nANTERIOR\n\n1090\n\nATUAL\n\n1115\n\nCONSUMO\n\n25\n\nCOBRADO\n\n106,00\n",
+    "proposta": {
+      "mes": "2026-12",
+      "anterior": 1090,
+      "atual": 1115,
+      "consumo": 25,
+      "cobrado": "106.00"
+    }
+  },
+  {
+    "arquivo": "teste/G058.png",
+    "grupo": "teste",
+    "modo": 6,
+    "ms": 325,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\n\nMES 2026-12\nANTERIOR 1107\nATUAL 1137\nCONSUMO 30\nCOBRADO 127,50\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-12",
+      "anterior": 1107,
+      "atual": 1137,
+      "consumo": 30,
+      "cobrado": "127.50"
+    }
+  },
+  {
+    "arquivo": "teste/G058.png",
+    "grupo": "teste",
+    "modo": 11,
+    "ms": 397,
+    "acertos": 5,
+    "bruto": "GAS LAB\n\n/\n\nG058\n\nFATURA RESIDENCIAL\n\nSIMULACAO\n\n|\n\nMES\n\n2026-12\n\nANTERIOR\n\n1107\n\nATUAL\n\n1137\n\nCONSUMO\n\n30\n\nCOBRADO\n\n127,50\n\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-12",
+      "anterior": 1107,
+      "atual": 1137,
+      "consumo": 30,
+      "cobrado": "127.50"
+    }
+  },
+  {
+    "arquivo": "teste/G059.png",
+    "grupo": "teste",
+    "modo": 6,
+    "ms": 353,
+    "acertos": 4,
+    "bruto": "FATURA RESIDENCIAL | SIMULACAO\nMES 2026-12\nANTERIOR 1124\nATUAL 1168\nCONSUMO 44\nCOBRADO 198 ,00\nLeituras e consumo em m3 / Cobrado em reais\n",
+    "proposta": {
+      "mes": "2026-12",
+      "anterior": 1124,
+      "atual": 1168,
+      "consumo": 44
+    }
+  },
+  {
+    "arquivo": "teste/G059.png",
+    "grupo": "teste",
+    "modo": 11,
+    "ms": 405,
+    "acertos": 2,
+    "bruto": "GAS LAB\n\n/\n\nG059\n\nFATURA RESIDENCIAL\n\n|\n\nSIMULACAO\n\nMES\n\n2026-12\n\nANTERIOR\n\n1124\n\n1168\n\nATUAL\n\n44\n\nCONSUMO\n\n198 ,00\n\nCOBRADO\n\nLeituras e consumo em m3 / Cobrado em reals\n",
+    "proposta": {
+      "mes": "2026-12",
+      "anterior": 1124,
+      "atual": 44
+    }
+  },
+  {
+    "arquivo": "teste/G060.png",
+    "grupo": "teste",
+    "modo": 6,
+    "ms": 153,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL SIMULACAO\n\nMES 2026-12\nANTERIOR 1141\nATUAL 1211\nCONSUMO 70\nCOBRADO 328,10\n",
+    "proposta": {
+      "mes": "2026-12",
+      "anterior": 1141,
+      "atual": 1211,
+      "consumo": 70,
+      "cobrado": "328.10"
+    }
+  },
+  {
+    "arquivo": "teste/G060.png",
+    "grupo": "teste",
+    "modo": 11,
+    "ms": 161,
+    "acertos": 5,
+    "bruto": "FATURA RESIDENCIAL\n\nSIMULACAO\n\nMES\n\n2026-12\n\nANTERIOR\n\n1141\n\nATUAL\n\n1211\n\nCONSUMO\n\n70\n\nCOBRADO\n\n328,10\n",
+    "proposta": {
+      "mes": "2026-12",
+      "anterior": 1141,
+      "atual": 1211,
+      "consumo": 70,
+      "cobrado": "328.10"
+    }
+  }
+]

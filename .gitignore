@@ -1,0 +1,22 @@
+# Ambiente virtual Python local (nunca versionar dependencias instaladas)
+.venv/
+venv/
+env/
+
+# Cache de bytecode compilado pelo interpretador Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Checkpoints temporarios do Jupyter Notebook
+.ipynb_checkpoints/
+
+# Arquivos temporarios de sistema operacional e editores
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+.vscode/settings.json
+
+# Logs locais efemeros (os relatorios oficiais de versionamento/logs/ podem ser versionados quando desejado)
+*.log
